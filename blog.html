@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Conseils de gestion administrative pour les entreprises | Excellya</title>
+<meta name="description" content="Des articles pratiques pour les dirigeants, indépendants et professions libérales qui veulent mieux tenir leur administratif.">
+<link rel="canonical" href="https://www.excellya.fr/blog">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Conseils de gestion administrative pour les entreprises | Excellya">
+<meta property="og:description" content="Des articles pratiques pour les dirigeants, indépendants et professions libérales qui veulent mieux tenir leur administratif.">
+<meta property="og:url" content="https://www.excellya.fr/blog">
+<meta property="og:locale" content="fr_FR">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/lora-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/roboto-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+
+<style>
+@font-face{font-family:"Lora";font-style:normal;font-weight:500;font-display:swap;src:url("/fonts/lora-latin-500-normal.woff2") format("woff2")}
+@font-face{font-family:"Lora";font-style:normal;font-weight:700;font-display:swap;src:url("/fonts/lora-latin-700-normal.woff2") format("woff2")}
+@font-face{font-family:"Alegreya";font-style:normal;font-weight:500;font-display:swap;src:url("/fonts/alegreya-latin-500-normal.woff2") format("woff2")}
+@font-face{font-family:"Alegreya";font-style:normal;font-weight:700;font-display:swap;src:url("/fonts/alegreya-latin-700-normal.woff2") format("woff2")}
+@font-face{font-family:"Roboto";font-style:normal;font-weight:400;font-display:swap;src:url("/fonts/roboto-latin-400-normal.woff2") format("woff2")}
+@font-face{font-family:"Roboto";font-style:normal;font-weight:500;font-display:swap;src:url("/fonts/roboto-latin-500-normal.woff2") format("woff2")}
+@font-face{font-family:"Roboto";font-style:normal;font-weight:700;font-display:swap;src:url("/fonts/roboto-latin-700-normal.woff2") format("woff2")}
+:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}
+
+/* Layout: charte Excellya (vert loup, anthracite, Lora/Alegreya/Roboto) — barre de navigation anthracite, fiches de mission en bloc */
+:root{
+  --paper:#F2F2F0; --sheet:#FFFFFF; --ink:#333333; --muted:#666666; --line:#DADAD6;
+  --vert:#1FC804; --pin:#128A02; --pin-soft:#E6F6E1; --stamp:#128A02; --on-pin:#FFFFFF;
+  --anthracite:#393731; --on-anth:#FFFFFF; --on-vert:#1E1D1A; --panel:rgba(255,255,255,.82);
+  --f-display:"Lora", Georgia, "Times New Roman", serif;
+  --f-nav:"Alegreya", Georgia, serif;
+  --f-body:"Roboto", "Segoe UI", system-ui, sans-serif;
+  --f-mono:"Roboto", "Segoe UI", system-ui, sans-serif;
+  --r:4px;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --paper:#1A1A18; --sheet:#242421; --ink:#E6E6E2; --muted:#A3A39C; --line:#3A3A35;
+  --vert:#1FC804; --pin:#45DB2A; --pin-soft:#1F2E1A; --stamp:#45DB2A; --on-pin:#10140D;
+  --anthracite:#121210; --on-anth:#E6E6E2; --on-vert:#10140D; --panel:rgba(26,26,24,.88); color-scheme:dark}}
+:root[data-theme="dark"]{
+  --paper:#1A1A18; --sheet:#242421; --ink:#E6E6E2; --muted:#A3A39C; --line:#3A3A35;
+  --vert:#1FC804; --pin:#45DB2A; --pin-soft:#1F2E1A; --stamp:#45DB2A; --on-pin:#10140D;
+  --anthracite:#121210; --on-anth:#E6E6E2; --on-vert:#10140D; --panel:rgba(26,26,24,.88); color-scheme:dark}
+
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font:400 16px/1.65 var(--f-body);-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--sheet)}
+a{color:var(--pin)}
+:focus-visible{outline:2px solid var(--pin);outline-offset:3px;border-radius:3px}
+.wrap{max-width:1120px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--f-display);line-height:1.18;text-wrap:balance;margin:0;color:var(--pin)}
+h1{font-size:clamp(1.9rem,4.6vw,3rem);font-weight:700}
+h2{font-size:clamp(1.5rem,3.2vw,2.15rem);font-weight:700}
+h3{font-size:1.15rem;font-weight:700}
+p{margin:0}
+.lead{font-size:1.12rem;color:var(--muted);max-width:60ch}
+.ref{font:500 .78rem/1.2 var(--f-nav);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.num{font-family:var(--f-mono);font-variant-numeric:tabular-nums}
+
+/* Header */
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--sheet)}
+.bar{display:flex;align-items:center;gap:16px;padding-block:12px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);min-width:0}
+.brand svg{flex:none}
+.brand b{font:700 1.6rem/1 var(--f-nav);color:var(--pin)}
+.brand small{display:block;font:500 .72rem/1.2 var(--f-body);color:var(--muted)}
+.bar .call{margin-left:auto;font:500 1rem var(--f-body);color:var(--ink);white-space:nowrap}
+.navband{background:var(--anthracite)}
+.tabs{overflow-x:auto;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tabs ul{display:flex;gap:4px;list-style:none;margin:0;padding:0}
+.tabs ul{gap:0}
+.tabs a{display:block;padding:14px 12px;text-decoration:none;color:var(--on-anth);font:500 .9rem/1 var(--f-nav);text-transform:uppercase;letter-spacing:.03em;white-space:nowrap}
+.tabs a:hover{background:rgba(255,255,255,.08)}
+.tabs a[aria-current="page"]{background:var(--vert);color:var(--on-vert)}
+
+/* Sections */
+main section.view{padding-block:48px 72px}
+.stack{display:flex;flex-direction:column;gap:20px}
+.hero{display:grid;grid-template-columns:1.25fr 1fr;gap:48px;align-items:center}
+.hero>*{min-width:0}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:var(--r);font-weight:700;text-decoration:none;border:1.5px solid var(--pin);font-size:.98rem;cursor:pointer;font-family:var(--f-body)}
+.btn.solid{background:var(--vert);border-color:var(--vert);color:var(--on-vert)}
+.btn.ghost{background:transparent;color:var(--pin)}
+.btn:hover{filter:brightness(1.08)}
+
+.fiche{background:var(--sheet);border:1px solid var(--line);border-radius:var(--r);padding:22px;box-shadow:0 1px 0 var(--line),0 14px 30px -18px rgba(20,40,40,.35);position:relative}
+.fiche .tab{position:absolute;top:-13px;left:18px;background:var(--vert);color:var(--on-vert);font:500 .7rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;padding:6px 10px;border-radius:4px}
+.fiche dl{display:grid;grid-template-columns:auto 1fr;gap:10px 18px;margin:8px 0 0}
+.fiche dt{font:500 .74rem/1.6 var(--f-mono);text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.fiche dd{margin:0;font-weight:600}
+.fiche .total{display:flex;justify-content:space-between;align-items:baseline;border-top:1.5px dashed var(--line);margin-top:16px;padding-top:14px}
+.fiche .total strong{font:700 1.6rem var(--f-mono)}
+.stamp{display:inline-block;border:1.5px solid var(--stamp);color:var(--stamp);font:500 .7rem/1 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;padding:6px 8px;border-radius:3px;transform:rotate(-3deg)}
+
+.band{background:var(--sheet);border-block:2px solid var(--vert)}
+.band .wrap{padding-block:44px}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.facts div{display:flex;flex-direction:column;gap:4px;min-width:0}
+.facts strong{font:700 1.35rem var(--f-display);color:var(--pin)}
+.facts span{color:var(--muted);font-size:.92rem}
+
+.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.grid2>*,.grid3>*{min-width:0}
+.card{background:var(--sheet);border:1px solid var(--line);border-radius:var(--r);padding:22px;display:flex;flex-direction:column;gap:10px}
+.card ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:4px}
+.card .more{margin-top:auto;font-weight:700;text-decoration:none}
+.audience{border-top:3px solid var(--vert)}
+.sec-head{display:flex;flex-direction:column;gap:10px;margin-bottom:28px}
+.block{margin-top:56px}
+
+.not{background:var(--pin-soft);border-radius:var(--r);padding:20px 22px;display:flex;flex-direction:column;gap:8px}
+.not ul{margin:0;padding-left:18px}
+
+table.tarif{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.tarif th,.tarif td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line)}
+.tarif th{font:500 .74rem var(--f-mono);text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.tarif td+td,.tarif th+th{text-align:right;font-family:var(--f-mono)}
+.scroll{overflow-x:auto}
+
+.communes{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:8px;list-style:none;padding:0;margin:0}
+.communes li{display:flex;justify-content:space-between;gap:10px;background:var(--sheet);border:1px solid var(--line);border-radius:4px;padding:9px 12px}
+.communes li span{font-family:var(--f-mono);color:var(--muted);font-size:.86rem}
+
+details{background:var(--sheet);border:1px solid var(--line);border-radius:var(--r);padding:0 20px}
+details+details{margin-top:10px}
+summary{cursor:pointer;font:700 1.05rem var(--f-display);color:var(--pin);padding:18px 0;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-family:var(--f-mono);color:var(--pin)}
+details[open] summary::after{content:"–"}
+details .ans{padding-bottom:18px;display:flex;flex-direction:column;gap:10px;color:var(--ink);max-width:70ch}
+
+form{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+form .full{grid-column:1/-1}
+label{display:flex;flex-direction:column;gap:6px;font-weight:600;font-size:.9rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:4px;padding:10px 12px;width:100%}
+textarea{min-height:130px;resize:vertical}
+.coord{display:flex;flex-direction:column;gap:14px}
+.coord .line{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:12px}
+.coord .val{font:500 1rem var(--f-mono);user-select:all;word-break:break-all}
+.copy{font:600 .8rem var(--f-body);background:none;border:1px solid var(--line);color:var(--ink);border-radius:4px;padding:6px 10px;cursor:pointer}
+.msg{background:var(--pin-soft);border-radius:var(--r);padding:16px;white-space:pre-wrap;font-size:.92rem}
+
+footer{background:var(--anthracite);border-top:4px solid var(--vert);font-size:.88rem;color:var(--on-anth)}
+footer p,footer .seo-terms{opacity:.82}
+footer .wrap{padding-block:32px;display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:24px}
+#v-accueil{background:var(--paper) url("/img/fond-accueil.jpg") center 35%/cover no-repeat}
+#v-qui-suis-je{background:var(--paper) url("/img/fond-qui-suis-je.jpg") center 40%/cover no-repeat}
+#v-contact{background:var(--paper) url("/img/fond-contact.jpg") center 70%/cover no-repeat}
+#v-prestations{background:var(--paper) url("/img/fond-tarifs.jpg") center/cover no-repeat}
+.photo .panel{max-width:1060px;margin-inline:clamp(0px,3vw,40px);margin-inline:auto;background:var(--panel);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);border-radius:6px;padding-block:44px;box-shadow:0 20px 50px -30px rgba(0,0,0,.45)}
+.photo .band{background:transparent;border-color:var(--vert)}
+@media (max-width:1140px){.photo .panel{margin-inline:clamp(8px,3vw,40px)}}
+.citylink{text-decoration:none;color:var(--ink);gap:6px}
+.citylink:hover{border-color:var(--vert)}
+.citylink p{color:var(--muted);font-size:.92rem}
+.prose{max-width:68ch;display:flex;flex-direction:column;gap:16px}
+.prose h2{margin-top:20px}
+.prose ul,.prose ol{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px}
+.meta{display:flex;flex-wrap:wrap;gap:8px 16px}
+.crumb{font-size:.88rem}
+.crumb a{text-decoration:none}
+.calc{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+.calc>*{min-width:0}
+.calc .inputs{display:flex;flex-direction:column;gap:14px}
+.check{flex-direction:row;align-items:flex-start;gap:10px;font-weight:500}
+.check input{width:auto;margin-top:4px}
+.res{display:flex;flex-direction:column;gap:12px}
+.res .row{display:flex;justify-content:space-between;align-items:baseline;gap:12px;border-bottom:1px solid var(--line);padding-bottom:10px}
+.res .row strong{font:700 1.5rem var(--f-body);font-variant-numeric:tabular-nums}
+.res .row.win strong{color:var(--pin)}
+.note{font-size:.85rem;color:var(--muted)}
+footer h4{margin:0 0 8px;font:700 1rem var(--f-nav);color:var(--on-anth);text-transform:uppercase;letter-spacing:.04em}
+footer ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:4px}
+footer a{color:var(--on-anth)}
+.seo-terms{font-size:.82rem;max-width:90ch}
+
+@media (max-width:860px){
+  .hero,.grid2,.grid3,footer .wrap{grid-template-columns:1fr}
+  .facts{grid-template-columns:repeat(2,1fr)}
+  .bar .call{display:none}
+  form{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:no-preference){
+  .view:not([hidden]){animation:in .35s ease both}
+  @keyframes in{from{transform:translateY(6px)}to{transform:none}}
+}
+
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="loup" viewBox="0 0 149 156"><path fill="currentColor" stroke="currentColor" stroke-width=".6" d="M37 0h5v1h-5zM36 1h7v1h-7zM35 2h9v1h-9zM34 3h11v1h-11zM73 3h2v1h-2zM33 4h12v1h-12zM72 4h4v1h-4zM32 5h13v1h-13zM71 5h5v1h-5zM32 6h14v1h-14zM70 6h6v1h-6zM31 7h15v1h-15zM69 7h7v1h-7zM31 8h15v1h-15zM69 8h7v1h-7zM30 9h16v1h-16zM68 9h8v1h-8zM29 10h17v1h-17zM67 10h9v1h-9zM29 11h17v1h-17zM67 11h9v1h-9zM29 12h17v1h-17zM66 12h10v1h-10zM28 13h9v1h-9zM38 13h8v1h-8zM65 13h11v1h-11zM28 14h7v1h-7zM39 14h7v1h-7zM65 14h11v1h-11zM27 15h7v1h-7zM39 15h7v1h-7zM64 15h12v1h-12zM27 16h7v1h-7zM39 16h7v1h-7zM63 16h13v1h-13zM26 17h7v1h-7zM38 17h7v1h-7zM63 17h13v1h-13zM26 18h6v1h-6zM37 18h8v1h-8zM62 18h14v1h-14zM26 19h5v1h-5zM36 19h9v1h-9zM61 19h15v1h-15zM25 20h6v1h-6zM37 20h8v1h-8zM51 20h2v1h-2zM60 20h16v1h-16zM25 21h5v1h-5zM38 21h7v1h-7zM52 21h3v1h-3zM59 21h17v1h-17zM25 22h4v1h-4zM39 22h6v1h-6zM52 22h24v1h-24zM24 23h5v1h-5zM40 23h5v1h-5zM52 23h24v1h-24zM24 24h4v1h-4zM40 24h4v1h-4zM52 24h24v1h-24zM24 25h4v1h-4zM40 25h4v1h-4zM53 25h24v1h-24zM23 26h4v1h-4zM40 26h4v1h-4zM53 26h24v1h-24zM23 27h4v1h-4zM40 27h4v1h-4zM53 27h25v1h-25zM23 28h3v1h-3zM40 28h3v1h-3zM52 28h28v1h-28zM23 29h3v1h-3zM40 29h3v1h-3zM52 29h31v1h-31zM22 30h4v1h-4zM40 30h3v1h-3zM52 30h32v1h-32zM22 31h3v1h-3zM40 31h3v1h-3zM52 31h34v1h-34zM22 32h3v1h-3zM40 32h2v1h-2zM52 32h35v1h-35zM22 33h2v1h-2zM40 33h2v1h-2zM51 33h36v1h-36zM21 34h3v1h-3zM40 34h2v1h-2zM63 34h24v1h-24zM21 35h2v1h-2zM40 35h2v1h-2zM63 35h24v1h-24zM21 36h2v1h-2zM40 36h1v1h-1zM64 36h23v1h-23zM16 37h1v1h-1zM20 37h2v1h-2zM40 37h1v1h-1zM65 37h22v1h-22zM15 38h2v1h-2zM20 38h2v1h-2zM69 38h19v1h-19zM14 39h3v1h-3zM73 39h16v1h-16zM14 40h3v1h-3zM73 40h16v1h-16zM13 41h4v1h-4zM74 41h16v1h-16zM12 42h5v1h-5zM76 42h15v1h-15zM11 43h6v1h-6zM76 43h16v1h-16zM11 44h5v1h-5zM76 44h16v1h-16zM10 45h6v1h-6zM76 45h4v1h-4zM81 45h12v1h-12zM9 46h7v1h-7zM76 46h3v1h-3zM81 46h12v1h-12zM8 47h8v1h-8zM81 47h5v1h-5zM88 47h6v1h-6zM7 48h9v1h-9zM82 48h2v1h-2zM89 48h5v1h-5zM6 49h10v1h-10zM90 49h4v1h-4zM7 50h9v1h-9zM91 50h4v1h-4zM11 51h5v1h-5zM93 51h2v1h-2zM11 52h5v1h-5zM94 52h1v1h-1zM11 53h6v1h-6zM11 54h6v1h-6zM12 55h5v1h-5zM85 55h2v1h-2zM12 56h5v1h-5zM83 56h3v1h-3zM12 57h5v1h-5zM82 57h4v1h-4zM97 57h1v1h-1zM13 58h4v1h-4zM80 58h5v1h-5zM96 58h3v1h-3zM13 59h4v1h-4zM79 59h6v1h-6zM96 59h3v1h-3zM13 60h4v1h-4zM77 60h7v1h-7zM95 60h5v1h-5zM14 61h3v1h-3zM76 61h8v1h-8zM95 61h6v1h-6zM14 62h4v1h-4zM74 62h10v1h-10zM94 62h8v1h-8zM15 63h3v1h-3zM72 63h12v1h-12zM94 63h8v1h-8zM16 64h2v1h-2zM71 64h13v1h-13zM94 64h9v1h-9zM17 65h1v1h-1zM71 65h14v1h-14zM94 65h9v1h-9zM51 66h2v1h-2zM73 66h12v1h-12zM95 66h9v1h-9zM47 67h6v1h-6zM74 67h10v1h-10zM95 67h9v1h-9zM13 68h3v1h-3zM43 68h9v1h-9zM76 68h9v1h-9zM95 68h10v1h-10zM12 69h7v1h-7zM36 69h16v1h-16zM78 69h8v1h-8zM96 69h10v1h-10zM11 70h40v1h-40zM81 70h6v1h-6zM96 70h11v1h-11zM11 71h38v1h-38zM83 71h4v1h-4zM97 71h12v1h-12zM11 72h40v1h-40zM85 72h1v1h-1zM97 72h14v1h-14zM11 73h40v1h-40zM98 73h15v1h-15zM11 74h39v1h-39zM99 74h16v1h-16zM11 75h38v1h-38zM99 75h17v1h-17zM11 76h36v1h-36zM101 76h17v1h-17zM11 77h34v1h-34zM102 77h18v1h-18zM12 78h31v1h-31zM103 78h19v1h-19zM5 79h36v1h-36zM105 79h18v1h-18zM5 80h37v1h-37zM107 80h18v1h-18zM6 81h39v1h-39zM109 81h17v1h-17zM6 82h39v1h-39zM111 82h17v1h-17zM6 83h39v1h-39zM113 83h16v1h-16zM7 84h35v1h-35zM115 84h15v1h-15zM8 85h31v1h-31zM117 85h15v1h-15zM8 86h29v1h-29zM81 86h5v1h-5zM119 86h14v1h-14zM9 87h26v1h-26zM77 87h8v1h-8zM120 87h7v1h-7zM9 88h25v1h-25zM74 88h10v1h-10zM121 88h3v1h-3zM10 89h23v1h-23zM72 89h12v1h-12zM9 90h24v1h-24zM70 90h13v1h-13zM4 91h33v1h-33zM68 91h14v1h-14zM133 91h7v1h-7zM2 92h39v1h-39zM67 92h14v1h-14zM131 92h13v1h-13zM3 93h38v1h-38zM67 93h13v1h-13zM131 93h15v1h-15zM5 94h36v1h-36zM68 94h13v1h-13zM131 94h16v1h-16zM9 95h32v1h-32zM70 95h11v1h-11zM131 95h17v1h-17zM8 96h33v1h-33zM70 96h10v1h-10zM131 96h18v1h-18zM5 97h36v1h-36zM69 97h10v1h-10zM132 97h17v1h-17zM2 98h38v1h-38zM69 98h11v1h-11zM134 98h15v1h-15zM0 99h40v1h-40zM69 99h13v1h-13zM134 99h15v1h-15zM1 100h40v1h-40zM49 100h1v1h-1zM70 100h13v1h-13zM134 100h15v1h-15zM3 101h38v1h-38zM45 101h5v1h-5zM71 101h11v1h-11zM133 101h15v1h-15zM12 102h37v1h-37zM72 102h10v1h-10zM133 102h14v1h-14zM17 103h32v1h-32zM71 103h10v1h-10zM132 103h14v1h-14zM17 104h31v1h-31zM71 104h10v1h-10zM131 104h13v1h-13zM15 105h33v1h-33zM71 105h9v1h-9zM131 105h11v1h-11zM13 106h34v1h-34zM70 106h9v1h-9zM131 106h10v1h-10zM11 107h36v1h-36zM70 107h8v1h-8zM131 107h9v1h-9zM8 108h39v1h-39zM70 108h6v1h-6zM130 108h8v1h-8zM8 109h42v1h-42zM70 109h5v1h-5zM129 109h8v1h-8zM15 110h35v1h-35zM70 110h3v1h-3zM128 110h8v1h-8zM14 111h36v1h-36zM70 111h3v1h-3zM127 111h8v1h-8zM12 112h37v1h-37zM126 112h8v1h-8zM11 113h38v1h-38zM125 113h8v1h-8zM9 114h40v1h-40zM124 114h8v1h-8zM8 115h41v1h-41zM61 115h1v1h-1zM92 115h8v1h-8zM122 115h9v1h-9zM8 116h41v1h-41zM58 116h4v1h-4zM91 116h13v1h-13zM120 116h10v1h-10zM9 117h40v1h-40zM54 117h7v1h-7zM91 117h21v1h-21zM117 117h12v1h-12zM11 118h49v1h-49zM98 118h29v1h-29zM21 119h39v1h-39zM101 119h25v1h-25zM20 120h39v1h-39zM105 120h20v1h-20zM19 121h40v1h-40zM109 121h14v1h-14zM17 122h42v1h-42zM65 122h1v1h-1zM112 122h9v1h-9zM16 123h43v1h-43zM62 123h5v1h-5zM73 123h5v1h-5zM15 124h51v1h-51zM71 124h6v1h-6zM14 125h52v1h-52zM70 125h6v1h-6zM16 126h50v1h-50zM68 126h7v1h-7zM17 127h58v1h-58zM18 128h56v1h-56zM20 129h53v1h-53zM22 130h51v1h-51zM23 131h49v1h-49zM23 132h48v1h-48zM23 133h47v1h-47zM22 134h48v1h-48zM21 135h48v1h-48zM21 136h47v1h-47zM20 137h4v1h-4zM32 137h35v1h-35zM31 138h36v1h-36zM31 139h35v1h-35zM30 140h35v1h-35zM30 141h34v1h-34zM29 142h35v1h-35zM29 143h34v1h-34zM28 144h3v1h-3zM42 144h20v1h-20zM28 145h1v1h-1zM42 145h19v1h-19zM41 146h20v1h-20zM41 147h4v1h-4zM52 147h8v1h-8zM52 148h7v1h-7zM51 149h7v1h-7zM51 150h7v1h-7zM51 151h6v1h-6zM51 152h5v1h-5zM52 153h3v1h-3zM52 154h3v1h-3zM53 155h1v1h-1z"/></symbol></svg>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="/" aria-label="Excellya, accueil">
+      <svg width="46" height="48" viewBox="0 0 149 156" aria-hidden="true" style="color:var(--vert)"><use href="#loup"/></svg>
+      <span><b>Excellya</b><small>Assistante administrative indépendante · Rennes, Laval et à distance</small></span>
+    </a>
+    <span class="call num">06 77 16 04 58</span>
+  </div>
+  <div class="navband"><nav class="wrap tabs" aria-label="Navigation principale">
+    <ul>
+      <li><a href="/">Accueil</a></li>
+      <li><a href="/prestations">Prestations &amp; tarifs</a></li>
+      <li><a href="/facturation-electronique">Facturation électronique</a></li>
+      <li><a href="/cout-assistante-externalisee">Combien ça coûte ?</a></li>
+      <li><a href="/rennes-metropole">Villes</a></li>
+      <li><a href="/qui-suis-je">Qui suis-je ?</a></li>
+      <li><a href="/faq">FAQ</a></li>
+      <li><a href="/contact">Contact</a></li>
+    </ul>
+  </nav></div>
+</header>
+<main>
+<section class="view" id="v-blog">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="ref">Conseils</span>
+      <h1>Conseils de gestion administrative</h1>
+      <p class="lead">Des articles pratiques pour les dirigeants, indépendants et professions libérales qui veulent mieux tenir leur administratif.</p>
+    </div>
+    <div class="grid3">
+      <a class="card citylink" href="/relancer-un-impaye"><span class="ref">Trésorerie</span><h3>Relancer un impayé : la méthode en 5 étapes</h3><p>Du premier rappel à la mise en demeure, sans abîmer la relation client.</p></a>
+      <a class="card citylink" href="/preparer-dossier-bilan"><span class="ref">Clôture</span><h3>Préparer son dossier de bilan pour l'expert-comptable</h3><p>La liste des pièces à rassembler et le bon calendrier.</p></a>
+      <a class="card citylink" href="/externaliser-administratif-rentable"><span class="ref">Organisation</span><h3>Externaliser son administratif : à partir de quand est-ce rentable ?</h3><p>Les signaux qui montrent qu'il est temps de déléguer.</p></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div>
+      <svg width="40" height="42" viewBox="0 0 149 156" aria-hidden="true" style="color:var(--vert);margin-bottom:8px"><use href="#loup"/></svg>
+      <h4>Excellya</h4>
+      <p>EI Anne Machon · 53410 Port-Brillet<br>Siret 910 258 458 00025<br>Intervention à Rennes, en Ille-et-Vilaine, en Mayenne et à distance dans toute la France.</p>
+    </div>
+    <div>
+      <h4>Prestations</h4>
+      <ul><li><a href="/prestations">Gestion administrative</a></li><li><a href="/entreprises">RAF externalisée</a></li><li><a href="/independants">Secrétariat indépendant</a></li><li><a href="/professions-liberales">Cabinets libéraux</a></li><li><a href="/formation-excel">Formation Excel</a></li></ul>
+    </div>
+    <div>
+      <h4>Villes</h4>
+      <ul><li><a href="/assistante-administrative-rennes">Rennes</a></li><li><a href="/assistante-administrative-cesson-sevigne">Cesson-Sévigné</a></li><li><a href="/assistante-administrative-saint-gregoire">Saint-Grégoire</a></li><li><a href="/assistante-administrative-bruz">Bruz</a></li><li><a href="/assistante-administrative-vitre">Vitré</a></li><li><a href="/assistante-administrative-chantepie">Chantepie</a></li><li><a href="/assistante-administrative-laval">Laval</a></li><li><a href="/assistante-administrative-change">Changé</a></li><li><a href="/assistante-administrative-saint-berthevin">Saint-Berthevin</a></li><li><a href="/assistante-administrative-la-gravelle">La Gravelle</a></li><li><a href="/rennes-metropole">Toute la zone</a></li></ul>
+    </div>
+    <div>
+      <h4>Infos</h4>
+      <ul><li><a href="/facturation-electronique">Facturation électronique</a></li><li><a href="/cout-assistante-externalisee">Combien ça coûte ?</a></li><li><a href="/blog">Conseils</a></li><li><a href="/faq">FAQ</a></li><li><a href="/contact">Contact</a></li><li><a href="/mentions-legales">Mentions légales</a></li></ul>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){
+  function copy(text,btn){
+    var done=function(){var t=btn.textContent;btn.textContent="Copié";setTimeout(function(){btn.textContent=t},1500)};
+    try{navigator.clipboard.writeText(text).then(done,function(){btn.textContent="Sélectionnez le texte"});}catch(e){btn.textContent="Sélectionnez le texte"}
+  }
+  document.querySelectorAll("[data-copy]").forEach(function(b){b.addEventListener("click",function(){copy(b.dataset.copy,b)})});
+  var cur=document.querySelector('.tabs a[aria-current="page"]'); if(cur&&cur.scrollIntoView) cur.scrollIntoView({block:"nearest",inline:"nearest"});
+  var f=document.getElementById("devis");
+  if(f){
+    f.addEventListener("submit",function(e){
+      e.preventDefault();
+      var g=function(id){return document.getElementById(id).value.trim()};
+      var txt="Bonjour,\n\nNom : "+g("f-nom")+"\nEntreprise : "+(g("f-ent")||"–")+"\nCommune : "+(g("f-ville")||"–")+"\nProfil : "+g("f-type")+"\n\nBesoin :\n"+g("f-besoin");
+      document.getElementById("out-txt").textContent=txt;
+      document.getElementById("out-mail").href="mailto:contact.excellya@gmail.com?subject="+encodeURIComponent("Demande de devis – "+(g("f-ent")||g("f-nom")))+"&body="+encodeURIComponent(txt);
+      document.getElementById("out").hidden=false;
+    });
+    document.getElementById("out-copy").addEventListener("click",function(){copy(document.getElementById("out-txt").textContent,this)});
+  }
+  if(document.getElementById("sim-h")){
+    var fmt=new Intl.NumberFormat("fr-FR",{maximumFractionDigits:0});
+    var sim=function(){
+      var num=function(id,d){var v=parseFloat(document.getElementById(id).value);return isFinite(v)&&v>=0?v:d};
+      var h=num("sim-h",20), brut=num("sim-brut",13.5), ch=num("sim-ch",35), min=document.getElementById("sim-min").checked;
+      var free=h*40, hs=min?Math.max(h,104):h, sal=hs*brut*(1+ch/100)*1.10;
+      document.getElementById("out-free").textContent=fmt.format(free)+" € HT";
+      document.getElementById("out-sal").textContent=fmt.format(sal)+" €";
+      document.getElementById("row-free").classList.toggle("win",free<=sal);
+      document.getElementById("row-sal").classList.toggle("win",sal<free);
+      var t=free<=sal?"Pour "+fmt.format(h)+" h par mois, l'externalisation revient environ "+fmt.format(sal-free)+" € moins cher par mois."
+        :"Pour "+fmt.format(h)+" h par mois, un salarié revient environ "+fmt.format(free-sal)+" € moins cher par mois. Une embauche peut être plus adaptée.";
+      if(min&&h<104) t+=" Le salarié est compté sur "+hs+" h, la durée minimale d'un temps partiel.";
+      document.getElementById("out-txt2").textContent=t;
+    };
+    ["sim-h","sim-brut","sim-ch","sim-min"].forEach(function(id){document.getElementById(id).addEventListener("input",sim)});
+    sim();
+  }
+})();
+</script>
+</body>
+</html>
