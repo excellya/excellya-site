@@ -2,4 +2,4 @@
 
 Site statique d'Excellya (assistante administrative indépendante, Rennes / Laval / à distance).
 
-Hébergé sur Cloudflare Pages : aucun build nécessaire, le dossier racine est publié tel quel.
+Hébergé sur Cloudflare (Workers, fichiers statiques) : les pages sont dans `public/`, la configuration dans `wrangler.jsonc`. Aucun build nécessaire.
