@@ -1,0 +1,10 @@
+# Anciennes adresses du site Jimdo -> nouvelles pages
+/prestations-et-tarifs /prestations 301
+/prestations-et-tarifs/ /prestations 301
+/qui-suis-je/ /qui-suis-je 301
+/faq/ /faq 301
+/contact/ /contact 301
+/about /mentions-legales 301
+/about/ /mentions-legales 301
+/j/privacy /mentions-legales 301
+/mentions-legales/ /mentions-legales 301

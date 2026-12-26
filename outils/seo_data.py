@@ -1,0 +1,155 @@
+# -*- coding: utf-8 -*-
+# Métadonnées SEO/GEO de chaque page du site Excellya (titre, description, fil d'Ariane, FAQ, type de page).
+D = "https://www.excellya.fr"
+LINKEDIN = "https://www.linkedin.com/in/anne-machon-administratif/"
+PUBLISHED = "2026-11-11"
+
+TARIF = "40 € HT de l'heure (48 € TTC), facturé au temps réel et ajusté au quart d'heure, sans engagement ni durée minimale"
+
+CITIES = {
+ "rennes": ("Rennes", "35000", "Ille-et-Vilaine"),
+ "cesson-sevigne": ("Cesson-Sévigné", "35510", "Ille-et-Vilaine"),
+ "saint-gregoire": ("Saint-Grégoire", "35760", "Ille-et-Vilaine"),
+ "bruz": ("Bruz", "35170", "Ille-et-Vilaine"),
+ "vitre": ("Vitré", "35500", "Ille-et-Vilaine"),
+ "chantepie": ("Chantepie", "35135", "Ille-et-Vilaine"),
+ "laval": ("Laval", "53000", "Mayenne"),
+ "change": ("Changé", "53810", "Mayenne"),
+ "saint-berthevin": ("Saint-Berthevin", "53940", "Mayenne"),
+ "la-gravelle": ("La Gravelle", "53410", "Mayenne"),
+}
+
+def prix_q(ville):
+    return (f"Combien coûte une assistante administrative à {ville} ?",
+            f"Mon tarif est de {TARIF}. Une intervention sur site à {ville} peut entraîner des frais de déplacement, précisés au devis. Les missions réalisées à distance n'en ont pas.")
+
+# page -> dict(title, desc, crumbs=[(label, path)], kind, faq=[(q, a)], service=(nom, type), city=slug)
+P = {}
+P["index"] = dict(
+ title="Assistante administrative indépendante Rennes & Laval | Excellya",
+ desc="Gestion administrative externalisée, RAF à temps partagé et formation Excel pour PME, indépendants et libéraux. Rennes, Laval et partout en France à distance. 40 € HT/h.",
+ kind="home")
+P["prestations"] = dict(
+ title="Tarifs assistante administrative : 40 € HT/h | Excellya",
+ desc="Facturation, relances, trésorerie, tableaux de bord, préparation des bilans, formation Excel : toutes les prestations d'Excellya à 40 € HT de l'heure, sans engagement.",
+ kind="service", service=("Gestion administrative externalisée", "Assistance administrative"),
+ faq=[("Quel est le tarif d'Excellya ?", f"Le tarif est de {TARIF}. Il comprend la rémunération, les charges sociales, les congés et le matériel d'Anne Machon. Vous ne payez que les heures réellement passées sur votre dossier."),
+      ("Excellya fait-elle la comptabilité ou la paie ?", "Non. La tenue de comptabilité est réservée aux experts-comptables, et Excellya ne fait ni bulletins de salaire, ni déclarations fiscales et sociales, ni permanence téléphonique. Anne Machon prépare en revanche les pièces et fait l'interface avec votre cabinet comptable."),
+      ("Peut-on commencer par une seule heure ?", "Oui. Il n'y a ni durée minimale ni engagement : une intervention ponctuelle d'une heure est possible, comme une mission régulière chaque semaine ou chaque mois.")])
+P["facturation-electronique"] = dict(
+ title="Facturation électronique 2026-2027 : accompagnement | Excellya",
+ desc="Réception obligatoire depuis septembre 2026, émission pour les PME en septembre 2027 : Excellya vous aide à choisir une plateforme agréée et à adapter vos factures.",
+ kind="service", service=("Accompagnement à la facturation électronique", "Conseil administratif"),
+ faq=[("Quand la facturation électronique devient-elle obligatoire pour une PME ?", "Depuis le 1er septembre 2026, toutes les entreprises assujetties à la TVA doivent pouvoir recevoir des factures électroniques. Les PME, TPE et micro-entreprises devront aussi les émettre à partir du 1er septembre 2027. Vérifiez les dernières informations sur impots.gouv.fr."),
+      ("Un PDF envoyé par e-mail suffit-il encore ?", "Non, pas entre entreprises soumises à la réforme. Les factures doivent passer par une plateforme agréée, dans un format structuré. Le PDF seul ne répond plus à l'obligation."),
+      ("Comment Excellya aide-t-elle concrètement ?", "Anne Machon fait un diagnostic de votre facturation, compare les plateformes adaptées à votre taille, met à jour vos données clients (SIREN, mentions obligatoires) et vous forme à l'outil. Votre expert-comptable reste votre interlocuteur pour la fiscalité.")])
+P["cout-assistante-externalisee"] = dict(
+ title="Coût d'une assistante administrative externalisée | Excellya",
+ desc="Simulateur gratuit : comparez le coût d'une assistante externalisée à 40 € HT/h avec celui d'un salarié. Rentable en dessous d'un mi-temps ou pour un besoin irrégulier.",
+ kind="service", service=("Gestion administrative externalisée", "Assistance administrative"),
+ faq=[("Combien coûte une assistante administrative indépendante ?", "Chez Excellya, 40 € HT de l'heure, soit 48 € TTC, facturés au temps réel. Sur les plateformes de freelances, les assistantes de la région rennaise affichent en général entre 150 et 350 € la journée."),
+      ("Est-ce moins cher qu'un salarié ?", "À l'heure, un salarié coûte souvent moins cher. L'externalisation devient rentable quand le besoin est inférieur à un mi-temps ou irrégulier, car vous ne payez que les heures utiles, sans recrutement, sans poste à équiper et sans durée minimale de contrat."),
+      ("La TVA est-elle récupérable ?", "Oui, si votre entreprise est assujettie à la TVA. C'est alors le prix hors taxes, 40 € de l'heure, qu'il faut comparer au coût d'un salarié.")])
+P["rennes-metropole"] = dict(
+ title="Zone d'intervention : Rennes, Laval et à distance | Excellya",
+ desc="Excellya intervient sur site à Rennes, Cesson-Sévigné, Chantepie, Vitré, Laval, Changé, Saint-Berthevin, La Gravelle et alentours, et à distance partout en France.",
+ kind="collection")
+P["entreprises"] = dict(
+ title="Assistante administrative externalisée pour PME | Excellya",
+ desc="Renfort administratif pour PME et grandes entreprises : absorber un pic, couvrir une absence, RAF externalisée à temps partagé, reporting. À Rennes, Laval ou à distance.",
+ kind="service", service=("RAF externalisée et renfort administratif pour PME", "Assistance administrative"),
+ faq=[("Qu'est-ce qu'une RAF externalisée ?", "Une responsable administrative et financière externalisée assure quelques heures par mois le suivi de trésorerie, les tableaux de bord, l'analyse des coûts et la préparation des clôtures, sans que l'entreprise ait à recruter un cadre à temps plein."),
+      ("Pouvez-vous remplacer une assistante absente ?", "Oui. Pendant un congé, un arrêt ou un recrutement, Anne Machon assure la continuité des tâches clés : facturation, relances, factures fournisseurs et classement."),
+      ("Comment s'intègre-t-on à nos outils ?", "Anne Machon travaille avec vos outils et vos process existants, à distance ou dans vos locaux. Son expérience en PME (informatique, énergies renouvelables, commerce) et en cabinet comptable facilite la prise en main.")])
+P["independants"] = dict(
+ title="Secrétaire indépendante pour artisans et TPE | Excellya",
+ desc="Devis, factures, relances d'impayés et dossier pour le comptable : confiez votre administratif à une secrétaire indépendante, même une heure par mois. 40 € HT/h.",
+ kind="service", service=("Secrétariat indépendant pour artisans et TPE", "Secrétariat"),
+ faq=[("Je suis artisan, est-ce utile pour moi ?", "Oui, surtout si vous faites vos devis et factures le soir. Chaque heure d'administratif déléguée est une heure de plus pour vos chantiers ou vos clients, et vos factures partent à temps."),
+      ("Faut-il un volume minimum d'heures ?", "Non. Une heure par mois suffit pour démarrer, sans engagement. La mission peut ensuite grandir avec votre activité."),
+      ("Je ne suis pas à l'aise avec les outils en ligne, est-ce un problème ?", "Non. Anne Machon vous aide à mettre en place des outils simples pour échanger les documents, ou passe récupérer les pièces si vous êtes en Ille-et-Vilaine ou en Mayenne.")])
+P["professions-liberales"] = dict(
+ title="Assistante pour professions libérales, Rennes | Excellya",
+ desc="Médecins, kinés, avocats, architectes, consultants : suivi des honoraires, organismes, courriers, archivage et dossier pour votre AGA, en toute confidentialité.",
+ kind="service", service=("Assistance administrative pour professions libérales", "Assistance administrative"),
+ faq=[("Quelles professions libérales accompagnez-vous ?", "Professions de santé (médecins, kinés, infirmiers, dentistes), avocats, architectes, consultants et experts. Les missions sont adaptées au fonctionnement de chaque cabinet."),
+      ("Comment la confidentialité est-elle garantie ?", "Les documents sont traités avec discrétion, sur le propre matériel d'Anne Machon. Les modalités de confidentialité sont précisées au devis selon la nature de votre activité."),
+      ("Pouvez-vous préparer ma déclaration pour l'AGA ?", "Anne Machon classe vos pièces de l'année et prépare le dossier pour votre comptable ou votre AGA. Elle ne remplit pas les déclarations fiscales, qui restent de votre ressort ou de celui de votre comptable.")])
+P["formation-excel"] = dict(
+ title="Formation Excel pour entreprises, Rennes et Laval | Excellya",
+ desc="Formation Excel sur vos propres fichiers : formules de gestion, tableaux croisés dynamiques, tableaux de bord. Individuel ou petit groupe, sur site ou en visio.",
+ kind="service", service=("Formation Excel en entreprise", "Formation bureautique"),
+ faq=[("À qui s'adresse la formation Excel ?", "Aux dirigeants, assistantes, comptables et équipes administratives, du niveau débutant au niveau avancé. La formation part de vos propres fichiers : suivi des factures, trésorerie, reporting."),
+      ("Comment se déroulent les séances ?", "En individuel ou en petit groupe, dans vos locaux en Ille-et-Vilaine et en Mayenne, ou en visio partout en France. Les séances durent 2 à 3 heures pour s'adapter aux agendas."),
+      ("Quel est le prix d'une formation Excel ?", "La formation est sur devis, après un échange pour évaluer votre niveau et vos objectifs.")])
+P["faq"] = dict(
+ title="FAQ assistante administrative indépendante | Excellya",
+ desc="Tarif, engagement, comptabilité, déplacements, travail à distance : les réponses aux questions fréquentes sur l'externalisation administrative avec Excellya.",
+ kind="faqpage")
+P["contact"] = dict(
+ title="Devis assistante administrative indépendante | Excellya",
+ desc="Demandez un devis gratuit à Anne Machon, assistante administrative indépendante : 06 77 16 04 58 ou contact.excellya@gmail.com. Rennes, Laval et à distance.",
+ kind="contact")
+P["qui-suis-je"] = dict(
+ title="Anne Machon, assistante administrative (DECF) | Excellya",
+ desc="Diplômée du DECF (Bac+4) en 2005, Anne Machon a exercé en cabinet comptable, en association et en PME avant de créer Excellya, à Port-Brillet entre Rennes et Laval.",
+ kind="about")
+P["blog"] = dict(
+ title="Conseils de gestion administrative | Excellya",
+ desc="Relancer un impayé, préparer son bilan, savoir quand externaliser : des conseils pratiques d'Anne Machon pour les dirigeants, indépendants et libéraux.",
+ kind="collection")
+P["mentions-legales"] = dict(
+ title="Mentions légales et confidentialité | Excellya",
+ desc="Mentions légales du site excellya.fr : éditeur, hébergement, propriété intellectuelle et protection des données personnelles.",
+ kind="page")
+P["relancer-un-impaye"] = dict(
+ title="Relancer un impayé : la méthode en 5 étapes | Excellya",
+ desc="Rappel courtois, appel, relance écrite, mise en demeure, recouvrement : la méthode en 5 étapes pour se faire payer, avec les délais légaux et l'indemnité de 40 €.",
+ kind="article", crumbs=[("Conseils", "/blog")])
+P["preparer-dossier-bilan"] = dict(
+ title="Préparer son dossier de bilan pour le comptable | Excellya",
+ desc="La liste des pièces à rassembler pour votre expert-comptable (banque, ventes, achats, frais, stocks) et le bon calendrier pour une clôture au 31 décembre.",
+ kind="article", crumbs=[("Conseils", "/blog")])
+P["externaliser-administratif-rentable"] = dict(
+ title="Externaliser son administratif : quand est-ce rentable ? | Excellya",
+ desc="Cinq signaux qui montrent qu'il est temps de déléguer son administratif, le calcul à faire et par où commencer. Avec un simulateur de coût.",
+ kind="article", crumbs=[("Conseils", "/blog")])
+
+# --- Pages villes : assistante administrative ---
+CITY_FAQ = {
+ "rennes": ("Travaillez-vous avec les cabinets d'avocats ou d'architectes rennais ?", "Oui. Suivi des honoraires et du temps passé, facturation, relances et échanges avec les organismes : ces missions conviennent bien aux cabinets libéraux du centre-ville de Rennes."),
+ "cesson-sevigne": ("Pouvez-vous suivre une facturation au jalon pour nos projets ?", "Oui. Anne Machon peut suivre l'avancement facturable de vos projets, émettre les factures à chaque jalon et relancer les encaissements, avec un tableau de suivi partagé."),
+ "saint-gregoire": ("Accompagnez-vous les cabinets médicaux de Saint-Grégoire ?", "Oui. Suivi des règlements, échanges avec les organismes, classement et préparation de la déclaration pour l'AGA : le cabinet reste concentré sur ses patients."),
+ "bruz": ("Pouvez-vous aider un créateur d'entreprise à Bruz ?", "Oui. Anne Machon peut mettre en place vos modèles de devis et de factures, un suivi des paiements et un prévisionnel de trésorerie, puis vous former à les tenir seul."),
+ "vitre": ("Pouvez-vous gérer un reporting QSE ?", "Oui. Anne Machon travaille régulièrement sur des données chiffrées d'entreprise, par exemple le suivi des déchets dans une démarche QSE, sous forme de tableaux de bord Excel."),
+ "chantepie": ("Pouvez-vous renforcer notre service comptable pendant la clôture ?", "Oui. En période de clôture, Anne Machon peut prendre en charge le classement des pièces, le pointage bancaire et le suivi des factures, pour libérer votre équipe."),
+ "laval": ("Pouvez-vous accompagner une PME lavalloise vers la facturation électronique ?", "Oui. Diagnostic, comparatif des plateformes agréées, mise à jour du fichier clients et prise en main de l'outil : les PME doivent émettre leurs factures électroniques au 1er septembre 2027."),
+ "change": ("Accompagnez-vous les start-up de la Technopole de Changé ?", "Oui. Facturation, notes de frais, suivi des échéances et des financements, tableaux de bord pour les associés : l'équipe reste concentrée sur son produit."),
+ "saint-berthevin": ("Pouvez-vous gérer les litiges de livraison et de facturation ?", "Oui. Rapprochement des commandes, bons de livraison et factures, puis suivi des litiges avec les fournisseurs et les clients, jusqu'à leur règlement."),
+ "la-gravelle": ("Travaillez-vous avec les entreprises du parc d'activités des Pavés ?", "Oui. Le parc des Pavés est à quelques minutes du bureau d'Anne Machon à Port-Brillet, ce qui permet des passages fréquents sur site avec des frais de déplacement réduits."),
+}
+for slug,(ville,cp,dep) in CITIES.items():
+    key="assistante-administrative-"+slug
+    P[key]=dict(
+      title=f"Assistante administrative à {ville} ({cp}) | Excellya",
+      desc=None,  # gardée depuis le lead
+      kind="service", city=slug, crumbs=[("Villes","/rennes-metropole")],
+      service=(f"Assistante administrative indépendante à {ville}", "Assistance administrative"),
+      faq=[(f"Intervenez-vous sur place à {ville} ?", f"Oui. Anne Machon, basée à Port-Brillet, se déplace à {ville} pour récupérer des documents, faire un point ou travailler dans vos locaux. Le reste de la mission peut se faire à distance."),
+           prix_q(ville), CITY_FAQ[slug]])
+
+# --- Pages villes : formation Excel ---
+FX = {
+ "rennes": ("Proposez-vous des formations Excel en intra dans nos bureaux à Rennes ?", "Oui. Anne Machon se déplace dans vos locaux à Rennes pour former vos équipes sur vos propres fichiers, ou anime les séances en visio."),
+ "cesson-sevigne": ("Nos équipes connaissent déjà Excel, la formation est-elle utile ?", "Oui. Pour un niveau intermédiaire ou avancé, la formation se concentre sur l'analyse, la consolidation de données, l'automatisation et la fiabilité des fichiers."),
+ "saint-gregoire": ("Je débute sur Excel, puis-je suivre la formation ?", "Oui. La formation commence par les bases, à votre rythme, et vous construisez avec Anne Machon le premier fichier dont votre commerce ou votre cabinet a besoin."),
+ "bruz": ("Pouvez-vous créer un modèle de devis et de factures sous Excel ?", "Oui. Anne Machon peut construire l'outil pour vous, avec numérotation et calculs automatiques, puis vous former à son utilisation pour que vous restiez autonome."),
+ "vitre": ("La formation peut-elle porter sur nos indicateurs de production ?", "Oui. La formation part de vos indicateurs réels : reporting de production, suivi QSE, import et nettoyage de données issues de vos logiciels."),
+}
+for slug,(q,a) in FX.items():
+    ville,cp,dep=CITIES[slug]
+    P["formation-excel-"+slug]=dict(
+      title=f"Formation Excel à {ville} ({cp}) | Excellya",
+      desc=None, kind="service", city=slug, crumbs=[("Formation Excel","/formation-excel")],
+      service=(f"Formation Excel à {ville}", "Formation bureautique"),
+      faq=[(q,a),(f"Combien coûte une formation Excel à {ville} ?", "La formation est sur devis, selon votre niveau, vos objectifs et le nombre de participants. Un premier échange permet de construire le programme.")])
