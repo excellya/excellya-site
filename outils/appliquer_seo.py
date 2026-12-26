@@ -35,6 +35,7 @@ person = {"@type": "Person", "@id": PERSON, "name": "Anne Machon", "jobTitle": "
           "knowsAbout": ["Gestion administrative", "Comptabilité d'entreprise", "Contrôle de gestion", "Microsoft Excel"]}
 website = {"@type": "WebSite", "@id": SITE, "url": D + "/", "name": "Excellya", "inLanguage": "fr-FR", "publisher": {"@id": ORG}}
 
+COORDS = {"rennes": (48.1147, -1.6794), "cesson-sevigne": (48.1211, -1.6033), "saint-gregoire": (48.1517, -1.6850)}
 KIND_TYPE = {"home": "WebPage", "service": "WebPage", "collection": "CollectionPage", "faqpage": "FAQPage", "contact": "ContactPage", "about": "AboutPage", "page": "WebPage", "article": "WebPage"}
 
 def faq_html(faq):
@@ -79,6 +80,7 @@ def graph(page, d, s, title, desc, canon):
         if d.get("city"):
             v, cp, dep = CITIES[d["city"]]
             svc["areaServed"] = {"@type": "City", "name": v, "address": {"@type": "PostalAddress", "postalCode": cp, "addressLocality": v, "addressCountry": "FR"}, "containedInPlace": {"@type": "AdministrativeArea", "name": dep}}
+            if d["city"] in COORDS: svc["areaServed"]["geo"] = {"@type": "GeoCoordinates", "latitude": COORDS[d["city"]][0], "longitude": COORDS[d["city"]][1]}
         else:
             svc["areaServed"] = AREAS
         nodes.append(svc)

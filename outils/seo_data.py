@@ -153,3 +153,63 @@ for slug,(q,a) in FX.items():
       desc=None, kind="service", city=slug, crumbs=[("Formation Excel","/formation-excel")],
       service=(f"Formation Excel à {ville}", "Formation bureautique"),
       faq=[(q,a),(f"Combien coûte une formation Excel à {ville} ?", "La formation est sur devis, selon votre niveau, vos objectifs et le nombre de participants. Un premier échange permet de construire le programme.")])
+
+# --- Secteur rennais : pages service × ville (décembre 2026) ---
+def _svc(key, title, desc, city, crumbs, service, faq):
+    P[key] = dict(title=title, desc=desc, kind="service", city=city, crumbs=crumbs, service=service, faq=faq)
+
+_R = [("Villes", "/rennes-metropole"), ("Rennes", "/assistante-administrative-rennes")]
+_C = [("Villes", "/rennes-metropole"), ("Cesson-Sévigné", "/assistante-administrative-cesson-sevigne")]
+_G = [("Villes", "/rennes-metropole"), ("Saint-Grégoire", "/assistante-administrative-saint-gregoire")]
+
+_svc("secretaire-independante-rennes", "Secrétaire indépendante à Rennes | Excellya",
+ "Secrétaire indépendante à Rennes pour TPE, artisans et indépendants : devis, factures, relances, courriers, classement. 40 € HT/h, sans engagement.",
+ "rennes", _R, ("Secrétaire indépendante à Rennes", "Secrétariat"),
+ [("Combien coûte une secrétaire indépendante à Rennes ?", "Chez Excellya, 40 € HT de l'heure (48 € TTC), facturés au temps réel et ajustés au quart d'heure, sans engagement ni minimum d'heures."),
+  ("Faites-vous la permanence téléphonique ?", "Non. Le secrétariat porte sur les devis, factures, relances, courriers, classement et la préparation des pièces pour le comptable, à distance ou dans vos locaux à Rennes."),
+  ("Peut-on vous confier seulement quelques heures par mois ?", "Oui. Une heure suffit pour démarrer, et la mission peut évoluer avec votre activité.")])
+_svc("raf-externalise-rennes", "RAF externalisée à temps partagé à Rennes | Excellya",
+ "RAF externalisée à Rennes : trésorerie, tableaux de bord, analyse des coûts, préparation des clôtures, quelques heures par mois. DECF (Bac+4), 40 € HT/h.",
+ "rennes", _R, ("RAF externalisée à temps partagé à Rennes", "Gestion administrative et financière"),
+ [("Qu'est-ce qu'une RAF à temps partagé ?", "C'est une responsable administrative et financière qui intervient quelques heures par semaine ou par mois dans une PME, pour le suivi de trésorerie, les tableaux de bord, l'analyse des coûts et la préparation des clôtures, sans recrutement d'un cadre à temps plein."),
+  ("Une RAF externalisée remplace-t-elle l'expert-comptable ?", "Non. La comptabilité, les comptes annuels et les déclarations restent du ressort de l'expert-comptable. La RAF prépare les pièces, suit les chiffres entre deux bilans et fait l'interface avec le cabinet."),
+  ("Combien coûte une RAF externalisée à Rennes ?", "Chez Excellya, 40 € HT de l'heure, au temps réel. Une demi-journée par mois suffit souvent pour le suivi de trésorerie et le tableau de bord d'une petite PME.")])
+_svc("facturation-electronique-rennes", "Facturation électronique à Rennes : accompagnement PME | Excellya",
+ "Accompagnement des PME rennaises vers la facturation électronique : diagnostic, choix d'une plateforme agréée, mise à jour des factures et prise en main.",
+ "rennes", _R, ("Accompagnement à la facturation électronique à Rennes", "Conseil administratif"),
+ [("Quand une PME rennaise doit-elle émettre des factures électroniques ?", "Au 1er septembre 2027 pour les PME, TPE et micro-entreprises. La réception est obligatoire pour toutes les entreprises depuis le 1er septembre 2026."),
+  ("Pouvez-vous venir dans nos locaux à Rennes ?", "Oui. Le diagnostic et la prise en main peuvent se faire sur place à Rennes ou en visio, selon votre préférence."),
+  ("Choisissez-vous la plateforme à notre place ?", "Non. Anne Machon compare les plateformes agréées adaptées à votre taille et à votre budget, et vous choisissez en connaissance de cause.")])
+_svc("secretaire-independante-cesson-sevigne", "Secrétaire indépendante à Cesson-Sévigné | Excellya",
+ "Secrétaire indépendante à Cesson-Sévigné pour start-up, consultants et TPE : factures, relances, notes de frais, courriers. 40 € HT/h, sans engagement.",
+ "cesson-sevigne", _C, ("Secrétaire indépendante à Cesson-Sévigné", "Secrétariat"),
+ [("Travaillez-vous avec des équipes en télétravail ?", "Oui. Le secrétariat se fait surtout à distance, avec vos outils, que l'équipe soit à Cesson-Sévigné, en télétravail ou répartie."),
+  ("Pouvez-vous gérer les notes de frais ?", "Oui : collecte des justificatifs, contrôle et préparation pour le comptable, chaque mois ou à la fréquence que vous choisissez."),
+  ("Quel est le tarif à Cesson-Sévigné ?", "40 € HT de l'heure (48 € TTC), au temps réel, sans engagement. Les déplacements sur place sont précisés au devis.")])
+_svc("facturation-electronique-cesson-sevigne", "Facturation électronique à Cesson-Sévigné | Excellya",
+ "Facturation électronique pour les sociétés de services de Cesson-Sévigné : facturation au jalon, grands comptes, SIREN clients, choix de la plateforme.",
+ "cesson-sevigne", _C, ("Accompagnement à la facturation électronique à Cesson-Sévigné", "Conseil administratif"),
+ [("Nos clients grands comptes exigent déjà des factures électroniques, que faire ?", "Il faut choisir rapidement une plateforme agréée compatible avec votre logiciel de facturation et vérifier que chaque facture reprend les références de commande attendues. Anne Machon vous accompagne sur ces deux points."),
+  ("La facturation au jalon est-elle compatible avec la réforme ?", "Oui. Il faut simplement que la plateforme choisie reprenne correctement vos jalons et vos références de projet. C'est l'un des points vérifiés lors du diagnostic."),
+  ("Quelle est l'échéance pour une PME de Cesson-Sévigné ?", "Réception obligatoire depuis le 1er septembre 2026, émission obligatoire au 1er septembre 2027.")])
+_svc("secretaire-independante-saint-gregoire", "Secrétaire indépendante à Saint-Grégoire | Excellya",
+ "Secrétaire indépendante à Saint-Grégoire pour commerces, artisans et TPE : factures fournisseurs, devis, relances, courriers. 40 € HT/h, sans engagement.",
+ "saint-gregoire", _G, ("Secrétaire indépendante à Saint-Grégoire", "Secrétariat"),
+ [("Je tiens un commerce, pouvez-vous vous adapter à mes horaires ?", "Oui. Les points peuvent être calés avant l'ouverture ou en fin de journée, et la plupart des tâches se font à distance à partir des documents transmis."),
+  ("Pouvez-vous contrôler les factures de nos fournisseurs ?", "Oui : rapprochement avec les commandes et les livraisons, signalement des écarts et suivi des litiges jusqu'à leur règlement."),
+  ("Quel est le tarif à Saint-Grégoire ?", "40 € HT de l'heure (48 € TTC), au temps réel, sans engagement ni minimum.")])
+_svc("cabinet-liberal-saint-gregoire", "Gestion administrative de cabinet libéral, Saint-Grégoire | Excellya",
+ "Médecins, kinés, dentistes, avocats à Saint-Grégoire : suivi des honoraires, organismes, classement et dossier AGA, en toute confidentialité. 40 € HT/h.",
+ "saint-gregoire", _G, ("Gestion administrative des cabinets libéraux à Saint-Grégoire", "Assistance administrative"),
+ [("Prenez-vous les rendez-vous des patients ?", "Non. Excellya ne fait ni prise de rendez-vous ni permanence téléphonique. La mission porte sur la gestion administrative du cabinet : honoraires, organismes, dépenses, classement et dossier pour la déclaration."),
+  ("Comment la confidentialité est-elle assurée ?", "Les documents sont traités sur le propre matériel d'Anne Machon, avec discrétion. Les modalités sont précisées au devis selon la nature de l'activité du cabinet."),
+  ("Pouvez-vous préparer le dossier pour mon AGA ?", "Oui : classement des pièces de l'année et préparation du dossier pour votre comptable ou votre AGA. La déclaration elle-même reste de votre ressort ou de celui de votre comptable.")])
+
+# FAQ enrichies des trois pages principales du secteur rennais
+for _slug, _q in [("rennes", ("Quels services proposez-vous aux entreprises rennaises ?", "Secrétariat indépendant, gestion administrative, RAF externalisée à temps partagé, accompagnement à la facturation électronique et formation Excel, pour les PME, indépendants et professions libérales de Rennes.")),
+                  ("cesson-sevigne", ("Quels services proposez-vous à Cesson-Sévigné ?", "Secrétariat indépendant, gestion administrative, tableaux de bord, accompagnement à la facturation électronique et formation Excel, pour les entreprises d'Atalante ViaSilva, des Champs Blancs et des zones d'activités de la commune.")),
+                  ("saint-gregoire", ("Quels services proposez-vous à Saint-Grégoire ?", "Secrétariat indépendant, gestion administrative des cabinets libéraux, contrôle des factures fournisseurs, préparation des bilans et formation Excel, pour les entreprises, commerces et cabinets de Saint-Grégoire."))]:
+    P["assistante-administrative-" + _slug]["faq"].insert(0, _q)
+P["assistante-administrative-rennes"]["desc"] = "Assistante administrative indépendante à Rennes : facturation, relances, trésorerie, RAF externalisée, facturation électronique. Sur site ou à distance, 40 € HT/h."
+P["assistante-administrative-cesson-sevigne"]["desc"] = "Assistante administrative indépendante à Cesson-Sévigné (ViaSilva, Champs Blancs, Rigourdière) : facturation, relances, notes de frais, tableaux de bord. 40 € HT/h."
+P["assistante-administrative-saint-gregoire"]["desc"] = "Assistante administrative indépendante à Saint-Grégoire (Edonia, Champ Daguet, Pontay) : factures, relances, cabinets libéraux, bilans. 40 € HT/h, sans engagement."
