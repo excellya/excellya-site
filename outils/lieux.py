@@ -16,11 +16,11 @@ L("rennes", kind="ville", nom="Rennes", cp="35000", dep="Ille-et-Vilaine",
         </ul>""",
   missions=["Prévisionnel de trésorerie à 12 mois et suivi mensuel", "Tableau de bord de direction : chiffre d'affaires, marge, charges, trésorerie", "Budget annuel et analyse des écarts", "Poste clients : facturation, relances, recouvrement amiable", "Préparation des clôtures et interface avec l'expert-comptable", "Dossiers bancaires : prévisionnel et pièces pour un financement"],
   carte=("Sur place à Rennes ou à distance", "Je travaille surtout à distance, avec vos outils. Pour un comité de direction, un point mensuel ou une clôture, je viens dans vos locaux : par l'A81, depuis Port-Brillet, c'est moins d'une heure de route."),
-  faq=[("Quelle différence entre une RAF et une DAF à temps partagé ?", "La RAF organise et suit la gestion administrative et financière au quotidien : facturation, trésorerie, fournisseurs, clôtures. La DAF à temps partagé ajoute le pilotage : prévisionnel, budget, tableaux de bord, aide à la décision et relation avec les banques. Les deux se font quelques heures par mois, sans recrutement."),
+  faq=[("Quelle différence entre une RAF et une DAF indépendante ?", "La RAF organise et suit la gestion administrative et financière au quotidien : facturation, trésorerie, fournisseurs, clôtures. La DAF indépendante ajoute le pilotage : prévisionnel, budget, tableaux de bord, aide à la décision et relation avec les banques. Les deux se font quelques heures par mois, sans recrutement."),
        ("Intervenez-vous dans les entreprises rennaises ?", "Oui. Anne Machon se déplace à Rennes pour les lancements, les comités de direction ou les clôtures. Le suivi courant se fait à distance."),
        ("Quel volume d'heures faut-il prévoir ?", "Pour une PME, une à deux journées par mois suffisent souvent pour le prévisionnel, le tableau de bord et le suivi du poste clients, avec un renfort en période de clôture.")])
 L("cesson-sevigne", kind="ville", nom="Cesson-Sévigné", cp="35510", dep="Ille-et-Vilaine",
-  lead="Sociétés de services, d'ingénierie et du numérique de Cesson-Sévigné : je pilote vos chiffres à temps partagé, de la facturation au jalon au prévisionnel de trésorerie, pour que la direction décide sur des données fiables.",
+  lead="Sociétés de services, d'ingénierie et du numérique de Cesson-Sévigné : je pilote vos chiffres en tant qu'indépendante, de la facturation au jalon au prévisionnel de trésorerie, pour que la direction décide sur des données fiables.",
   local_titre="Les pôles d'activité de Cesson-Sévigné",
   local="""<p>Cesson-Sévigné réunit une forte concentration d'entreprises de services, d'ingénierie et de technologie. Leur modèle repose souvent sur des projets facturés au jalon ou au temps passé : la rentabilité se joue projet par projet, et la trésorerie dépend du rythme des encaissements.</p>
         <ul>
@@ -34,7 +34,7 @@ L("cesson-sevigne", kind="ville", nom="Cesson-Sévigné", cp="35510", dep="Ille-
        ("Notre trésorerie est tendue à cause des délais de paiement, que faire ?", "Un prévisionnel de trésorerie, un suivi serré du poste clients et une facturation au jalon sans retard sont les premiers leviers. Anne Machon les met en place et les suit."),
        ("Intervenez-vous sur place à Cesson-Sévigné ?", "Oui, pour les lancements et les points mensuels. Le reste du suivi se fait à distance.")])
 L("saint-gregoire", kind="ville", nom="Saint-Grégoire", cp="35760", dep="Ille-et-Vilaine",
-  lead="Agences du parc Edonia, PME des zones d'activités, commerces et cabinets de santé : je prends en charge le pilotage administratif et financier des entreprises de Saint-Grégoire, à temps partagé.",
+  lead="Agences du parc Edonia, PME des zones d'activités, commerces et cabinets de santé : je prends en charge le pilotage administratif et financier des entreprises de Saint-Grégoire, en tant qu'indépendante.",
   local_titre="Un pôle économique au nord de Rennes",
   local="""<p>Saint-Grégoire réunit des bureaux du parc Edonia et du secteur Alphasis, des PME et artisans des zones d'activités, des commerces et un pôle santé important. Les besoins financiers y sont très différents : reporting vers un siège pour une agence, suivi de marge pour un commerce, pilotage de trésorerie pour une PME.</p>
         <ul>
@@ -48,7 +48,7 @@ L("saint-gregoire", kind="ville", nom="Saint-Grégoire", cp="35760", dep="Ille-e
        ("Accompagnez-vous les commerces de Saint-Grégoire ?", "Oui : suivi du chiffre d'affaires et de la marge, des stocks et des fournisseurs, prévisionnel de trésorerie pour les périodes creuses."),
        ("Intervenez-vous sur place ?", "Oui, à Saint-Grégoire pour les lancements et les points réguliers. Le suivi courant se fait à distance.")])
 L("bruz", kind="ville", nom="Bruz", cp="35170", dep="Ille-et-Vilaine",
-  lead="PME du campus de Ker Lann et du sud de la métropole : je vous apporte une fonction financière à temps partagé, du prévisionnel au tableau de bord, sans recruter de cadre financier.",
+  lead="PME du campus de Ker Lann et du sud de la métropole : je vous apporte une fonction financière en tant qu'indépendante, du prévisionnel au tableau de bord, sans recruter de cadre financier.",
   local_titre="Le sud de la métropole",
   local="""<p>Autour du campus de Ker Lann et dans les communes du sud de Rennes, de nombreuses PME sont en phase de croissance : nouveaux locaux, embauches, premiers financements bancaires. C'est le moment où un suivi financier structuré fait la différence.</p>
         <p>J'interviens aussi à Chartres-de-Bretagne, Saint-Jacques-de-la-Lande, Pont-Péan, Laillé et Orgères.</p>""",
@@ -58,7 +58,7 @@ L("bruz", kind="ville", nom="Bruz", cp="35170", dep="Ille-et-Vilaine",
        ("Faut-il un minimum d'heures ?", "Non. Une mission ponctuelle, comme un prévisionnel, est possible, comme un suivi mensuel."),
        ("Intervenez-vous sur place à Bruz ?", "Oui, pour les lancements et les points importants. Le reste se fait à distance.")])
 L("vitre", kind="ville", nom="Vitré", cp="35500", dep="Ille-et-Vilaine",
-  lead="Industriels, PME et entreprises artisanales du pays de Vitré : basée à Port-Brillet, entre Vitré et Laval, je pilote vos coûts, vos marges et votre trésorerie à temps partagé.",
+  lead="Industriels, PME et entreprises artisanales du pays de Vitré : basée à Port-Brillet, entre Vitré et Laval, je pilote vos coûts, vos marges et votre trésorerie en tant qu'indépendante.",
   local_titre="Un tissu industriel dense",
   local="""<p>Le pays de Vitré compte de nombreuses PME industrielles et entreprises artisanales. Les enjeux financiers y sont concrets : coûts de revient, marges, stocks, besoin en fonds de roulement. Les dirigeants y gèrent souvent eux-mêmes le suivi financier, sans outil adapté.</p>
         <p>J'interviens aussi à Châteaubourg, Argentré-du-Plessis, Étrelles, Val-d'Izé et La Guerche-de-Bretagne.</p>""",
@@ -68,7 +68,7 @@ L("vitre", kind="ville", nom="Vitré", cp="35500", dep="Ille-et-Vilaine",
        ("Pouvez-vous gérer un reporting QSE ?", "Oui. Anne Machon travaille régulièrement sur des données chiffrées d'entreprise, par exemple le suivi des déchets dans une démarche QSE."),
        ("Êtes-vous loin de Vitré ?", "Non. Le bureau d'Excellya est à Port-Brillet, entre Vitré et Laval.")])
 L("chantepie", kind="ville", nom="Chantepie", cp="35135", dep="Ille-et-Vilaine",
-  lead="PME industrielles, grossistes et sociétés de services de l'Écopôle Sud-Est : je renforce votre fonction financière à temps partagé, notamment en période de clôture.",
+  lead="PME industrielles, grossistes et sociétés de services de l'Écopôle Sud-Est : je renforce votre fonction financière en tant qu'indépendante, notamment en période de clôture.",
   local_titre="Au cœur de l'Écopôle Sud-Est",
   local="""<p>L'Écopôle Sud-Est, ancienne ZI Sud-Est, réunit environ 700 entreprises sur Rennes, Cesson-Sévigné et Chantepie : PME industrielles, grossistes, artisans et sociétés de services. Beaucoup ont un service comptable réduit, vite saturé lors des clôtures ou des pics d'activité.</p>
         <p>À Chantepie : la ZA des Loges - Logettes, la ZAC des Rives du Blosne, le Val Blanc et le parc d'activités Rocade Sud.</p>""",
@@ -78,7 +78,7 @@ L("chantepie", kind="ville", nom="Chantepie", cp="35135", dep="Ille-et-Vilaine",
        ("Intervenez-vous pour un besoin ponctuel ?", "Oui, sans engagement ni durée minimale."),
        ("Quels services pour un grossiste ?", "Suivi du poste clients et des encaissements, contrôle des factures fournisseurs, suivi de marge et prévisionnel de trésorerie.")])
 L("laval", kind="ville", nom="Laval", cp="53000", dep="Mayenne",
-  lead="PME, sièges et cabinets de l'agglomération lavalloise : basée à Port-Brillet, à une vingtaine de minutes, je tiens votre fonction administrative et financière à temps partagé.",
+  lead="PME, sièges et cabinets de l'agglomération lavalloise : basée à Port-Brillet, à une vingtaine de minutes, je tiens votre fonction administrative et financière en tant qu'indépendante.",
   local_titre="Le premier pôle économique de la Mayenne",
   local="""<p>Laval concentre une grande partie des entreprises du département : industriels des zones d'activités, sièges de groupes mayennais, sociétés de services, cabinets du centre-ville. La proximité de mon bureau permet des passages fréquents sur site.</p>
         <ul>
@@ -92,7 +92,7 @@ L("laval", kind="ville", nom="Laval", cp="53000", dep="Mayenne",
        ("Accompagnez-vous une PME lavalloise vers la facturation électronique ?", "Oui : diagnostic, comparatif des plateformes agréées, mise à jour du fichier clients et prise en main. Les PME doivent émettre leurs factures électroniques au 1er septembre 2027."),
        ("Faites-vous la comptabilité ?", "Non. La tenue de la comptabilité est réservée aux experts-comptables. Anne Machon prépare les pièces et fait l'interface avec le cabinet.")])
 L("change", kind="ville", nom="Changé", cp="53810", dep="Mayenne",
-  lead="Start-up de la Technopole, PME des zones d'activités : je vous apporte une fonction financière à temps partagé, du suivi des financements aux tableaux de bord pour les associés.",
+  lead="Start-up de la Technopole, PME des zones d'activités : je vous apporte une fonction financière en tant qu'indépendante, du suivi des financements aux tableaux de bord pour les associés.",
   local_titre="La Technopole et les zones d'activités",
   local="""<p>Changé compte six zones artisanales, plus de 200 entreprises dont de grands groupes, et le parc Technopole avec les écoles d'ingénieurs. Les jeunes entreprises de la Technopole ont des besoins financiers précis : suivi des aides et des prêts, prévisionnel pour les investisseurs, tableau de bord pour les associés.</p>
         <ul>
@@ -115,7 +115,7 @@ L("saint-berthevin", kind="ville", nom="Saint-Berthevin", cp="53940", dep="Mayen
        ("Gérez-vous les litiges de facturation ?", "Oui : rapprochement des commandes, des livraisons et des factures, puis suivi des écarts jusqu'à leur règlement."),
        ("Quel est le tarif ?", "40 € HT de l'heure, au temps réel, sans engagement.")])
 L("la-gravelle", kind="ville", nom="La Gravelle", cp="53410", dep="Mayenne",
-  lead="Au bord de l'A81, le parc d'activités des Pavés accueille des entreprises de la logistique et de l'industrie. Installée à quelques minutes, à Port-Brillet, je pilote leurs chiffres à temps partagé.",
+  lead="Au bord de l'A81, le parc d'activités des Pavés accueille des entreprises de la logistique et de l'industrie. Installée à quelques minutes, à Port-Brillet, je pilote leurs chiffres en tant qu'indépendante.",
   local_titre="Le parc d'activités des Pavés",
   local="""<p>Le parc d'activités des Pavés, juste à côté du péage de La Gravelle, attire des entreprises qui ont besoin d'être entre Rennes et Laval. Logistique, transport, industrie : ce sont des activités où les flux financiers sont importants et où un suivi rigoureux protège la marge.</p>
         <p>J'interviens aussi à Port-Brillet, Saint-Pierre-la-Cour, La Brûlatte et Loiron-Ruillé.</p>""",
@@ -128,7 +128,7 @@ L("la-gravelle", kind="ville", nom="La Gravelle", cp="53410", dep="Mayenne",
 # ---------- Pôles d'affaires ----------
 L("eurorennes", kind="pole", nom="EuroRennes", ville="rennes", place="EuroRennes – quartier de la gare de Rennes", ref="Rennes · Quartier d'affaires de la gare",
   h1="RAF et DAF externalisée à EuroRennes et dans le quartier de la gare",
-  lead="Sièges régionaux, cabinets de conseil, d'avocats et d'expertise du quartier de la gare de Rennes : je renforce votre fonction financière à temps partagé, sans créer de poste.",
+  lead="Sièges régionaux, cabinets de conseil, d'avocats et d'expertise du quartier de la gare de Rennes : je renforce votre fonction financière en tant qu'indépendante, sans créer de poste.",
   bref=[("Pour qui", "Sièges et directions régionales, cabinets de conseil, d'avocats, d'expertise"), ("Accès", "Gare de Rennes, métro lignes A et B"), ("Missions", "Reporting au siège, honoraires, trésorerie, clôtures"), ("Tarif", "40 € HT de l'heure, sans engagement")],
   corps="""        <h2>Un quartier de sièges et de cabinets</h2>
         <p>Le quartier d'affaires de la gare de Rennes accueille surtout des directions régionales, des sièges d'entreprises bretonnes et des cabinets de conseil, d'avocats ou d'expertise. Les équipes sont réduites : la fonction financière repose souvent sur une seule personne, qui sature dès qu'une clôture ou un audit arrive.</p>
@@ -158,8 +158,8 @@ L("la-courrouze", kind="pole", nom="La Courrouze", ville="rennes", place="La Cou
        ("Travaillez-vous avec les petites équipes en centre d'affaires ?", "Oui : prévisionnel de trésorerie, poste clients, tableau de bord, quelques heures par mois."),
        ("Intervenez-vous près de l'aéroport ?", "Oui, dans la zone Airlande et dans tout le sud-ouest de la métropole rennaise.")])
 L("atalante", kind="pole", nom="Atalante Beaulieu et ViaSilva", ville="cesson-sevigne", place="Technopole Atalante Beaulieu et ViaSilva", ref="Rennes Beaulieu · Cesson-Sévigné ViaSilva",
-  h1="DAF à temps partagé pour les start-up d'Atalante et ViaSilva",
-  lead="Start-up, éditeurs de logiciels, entreprises de cybersécurité et de R&D de la technopole : je tiens votre fonction financière à temps partagé pour que les fondateurs restent sur le produit et les clients.",
+  h1="DAF indépendante pour les start-up d'Atalante et ViaSilva",
+  lead="Start-up, éditeurs de logiciels, entreprises de cybersécurité et de R&D de la technopole : je tiens votre fonction financière en tant qu'indépendante pour que les fondateurs restent sur le produit et les clients.",
   bref=[("Pour qui", "Start-up, scale-up, éditeurs, cybersécurité, R&D"), ("Accès", "Métro B, stations Atalante et Cesson – ViaSilva"), ("Missions", "Prévisionnel, suivi des financements, tableaux de bord investisseurs"), ("Tarif", "40 € HT de l'heure, sans engagement")],
   corps="""        <h2>La fonction financière d'une start-up</h2>
         <p>Autour du campus de Beaulieu et du quartier ViaSilva, la technopole rassemble des entreprises du numérique, de la cybersécurité et de la recherche. Dans une start-up, la finance retombe souvent sur un fondateur, alors que les enjeux sont forts : autonomie de trésorerie, échéances des aides, attentes des investisseurs.</p>
@@ -173,12 +173,12 @@ L("atalante", kind="pole", nom="Atalante Beaulieu et ViaSilva", ville="cesson-se
         </ul>
         <h2>À distance, comme vos équipes</h2>
         <p>Je travaille avec vos outils en ligne, que l'équipe soit sur site, en télétravail ou répartie. Je me déplace à Beaulieu ou à ViaSilva pour les comités et les points importants.</p>""",
-  faq=[("Une start-up a-t-elle besoin d'une DAF à temps partagé ?", "Dès que la trésorerie, les financements et le reporting aux investisseurs prennent du temps aux fondateurs, oui. Quelques heures par mois suffisent souvent."),
+  faq=[("Une start-up a-t-elle besoin d'une DAF indépendante ?", "Dès que la trésorerie, les financements et le reporting aux investisseurs prennent du temps aux fondateurs, oui. Quelques heures par mois suffisent souvent."),
        ("Pouvez-vous suivre notre autonomie de trésorerie ?", "Oui : prévisionnel mensuel, nombre de mois d'autonomie, alerte quand il faut préparer le prochain financement."),
        ("Préparez-vous un tableau de bord pour nos investisseurs ?", "Oui, sous Excel, mis à jour chaque mois, avec les indicateurs qu'ils suivent.")])
 L("champeaux-route-de-lorient", kind="pole", nom="Champeaux et route de Lorient", ville="rennes", place="Atalante Champeaux et route de Lorient, Rennes", ref="Rennes nord-ouest et ouest",
   h1="RAF externalisée à Atalante Champeaux et route de Lorient",
-  lead="PME installées et agences régionales de l'ouest et du nord-ouest rennais : je reprends le pilotage financier courant et je structure vos outils de suivi, à temps partagé.",
+  lead="PME installées et agences régionales de l'ouest et du nord-ouest rennais : je reprends le pilotage financier courant et je structure vos outils de suivi, en tant qu'indépendante.",
   bref=[("Pour qui", "PME installées, agences de groupes nationaux, sociétés de services"), ("Secteurs", "Atalante Champeaux, route de Lorient, parc des Chevrons"), ("Missions", "Structuration, contrôle de gestion, reporting, trésorerie"), ("Tarif", "40 € HT de l'heure, sans engagement")],
   corps="""        <h2>Des entreprises installées de longue date</h2>
         <p>Au nord-ouest de Rennes, Atalante Champeaux réunit des entreprises de technologie et de services, des centres d'affaires et des agences. À l'ouest, la route de Lorient concentre de grands immeubles de bureaux et des PME établies, et le parc des Chevrons accueille de nouvelles surfaces de bureaux sur une ancienne friche industrielle.</p>
@@ -197,7 +197,7 @@ L("champeaux-route-de-lorient", kind="pole", nom="Champeaux et route de Lorient"
        ("Pouvez-vous réduire nos coûts ?", "Anne Machon passe en revue les contrats d'assurance, de prestataires et les frais bancaires, et vous propose des pistes d'économie chiffrées.")])
 L("laval-gare", kind="pole", nom="Quartier de la gare de Laval", ville="laval", place="Quartier de la gare de Laval", ref="Laval · Quartier d'affaires de la gare",
   h1="RAF et DAF externalisée dans le quartier de la gare de Laval",
-  lead="Sièges mayennais, agences et sociétés de services installés autour de la gare de Laval : je tiens votre fonction financière à temps partagé, à une vingtaine de minutes de mon bureau.",
+  lead="Sièges mayennais, agences et sociétés de services installés autour de la gare de Laval : je tiens votre fonction financière en tant qu'indépendante, à une vingtaine de minutes de mon bureau.",
   bref=[("Pour qui", "Sièges mayennais, agences, sociétés de services"), ("Accès", "Gare LGV de Laval, à une vingtaine de minutes de Port-Brillet"), ("Missions", "Pilotage, trésorerie, reporting, facturation électronique"), ("Tarif", "40 € HT de l'heure, sans engagement")],
   corps="""        <h2>Un nouveau quartier de bureaux</h2>
         <p>Depuis l'arrivée de la ligne à grande vitesse, le quartier de la gare de Laval s'est transformé : immeubles de bureaux face au parvis, Maison des entreprises, espaces de coworking. Il réunit des sièges de groupes mayennais, des agences bancaires et des sociétés de services.</p>

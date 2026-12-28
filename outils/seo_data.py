@@ -10,19 +10,19 @@ TARIF = "40 € HT de l'heure (48 € TTC), facturé au temps réel et ajusté a
 CITIES = {k: (v["nom"], v["cp"], v["dep"]) for k, v in LIEUX.items() if v["kind"] == "ville"}
 
 P = {}
-P["index"] = dict(title="RAF et DAF externalisée à temps partagé, Rennes & Laval | Excellya",
- desc="RAF et DAF externalisée à temps partagé pour PME, TPE et cabinets libéraux : trésorerie, tableaux de bord, contrôle de gestion, clôtures. Rennes, Laval, à distance. 40 € HT/h.",
+P["index"] = dict(title="RAF et DAF indépendante, Rennes & Laval | Excellya",
+ desc="RAF et DAF indépendante pour PME, TPE et cabinets libéraux : trésorerie, tableaux de bord, contrôle de gestion, clôtures. Rennes, Laval, à distance. 40 € HT/h.",
  kind="home")
 P["prestations"] = dict(title="RAF / DAF externalisée : missions et tarif | Excellya",
  desc="Trésorerie, budget, tableaux de bord, contrôle de gestion, poste clients, clôtures, banques : les missions de RAF et DAF externalisée d'Excellya, à 40 € HT de l'heure.",
- kind="service", service=("RAF et DAF externalisée à temps partagé", "Direction administrative et financière externalisée"),
+ kind="service", service=("RAF et DAF indépendante", "Direction administrative et financière externalisée"),
  faq=[("Quel est le tarif d'Excellya ?", f"Le tarif est de {TARIF}. Une PME prévoit souvent une à deux journées par mois."),
       ("Excellya tient-elle la comptabilité ?", "Non. La tenue de la comptabilité est réservée aux experts-comptables. Anne Machon prépare les clôtures, suit les chiffres entre deux bilans et fait l'interface avec votre cabinet."),
       ("Peut-on confier une mission ponctuelle ?", "Oui : un prévisionnel, une clôture, un tableau de bord ou un dossier bancaire, sans engagement ni durée minimale.")])
-P["entreprises"] = dict(title="RAF et DAF à temps partagé pour PME et ETI | Excellya",
- desc="Une RAF ou une DAF à temps partagé pour les PME et ETI : budget, prévisionnel, tableaux de bord, contrôle de gestion, clôtures et banques, sans recruter de cadre.",
- kind="service", service=("RAF et DAF à temps partagé pour PME et ETI", "Direction administrative et financière externalisée"),
- faq=[("Qu'est-ce qu'une DAF à temps partagé ?", "Une directrice administrative et financière qui intervient quelques jours par mois dans plusieurs entreprises. Elle apporte le pilotage financier (prévisionnel, budget, tableaux de bord, banques) au volume dont la PME a réellement besoin."),
+P["entreprises"] = dict(title="RAF et DAF indépendante pour PME et ETI | Excellya",
+ desc="Une RAF ou une DAF indépendante pour les PME et ETI : budget, prévisionnel, tableaux de bord, contrôle de gestion, clôtures et banques, sans recruter de cadre.",
+ kind="service", service=("RAF et DAF indépendante pour PME et ETI", "Direction administrative et financière externalisée"),
+ faq=[("Qu'est-ce qu'une DAF indépendante ?", "Une directrice administrative et financière qui intervient comme prestataire indépendante, sans contrat de travail. Elle apporte le pilotage financier (prévisionnel, budget, tableaux de bord, banques) au volume dont l'entreprise a réellement besoin."),
       ("Pouvez-vous assurer l'intérim d'un responsable financier ?", "Oui. Pendant une absence ou un recrutement, Anne Machon assure la continuité de la fonction financière : trésorerie, poste clients, fournisseurs, clôtures."),
       ("Travaillez-vous avec notre expert-comptable ?", "Oui, systématiquement. Il reste en charge de la comptabilité et des comptes annuels ; Excellya prépare les éléments et pilote les chiffres en cours d'année.")])
 P["independants"] = dict(title="Pilotage financier pour TPE et indépendants | Excellya",
@@ -45,7 +45,7 @@ P["facturation-electronique"] = dict(title="Facturation électronique 2026-2027 
       ("Comment Excellya aide-t-elle concrètement ?", "Diagnostic de votre facturation, comparatif des plateformes adaptées à votre taille, mise à jour des données clients (SIREN, mentions obligatoires) et prise en main de l'outil.")])
 P["cout-raf-daf-externalise"] = dict(title="Coût d'une RAF ou DAF externalisée | Excellya",
  desc="Simulateur : comparez le coût d'une RAF ou DAF externalisée à 40 € HT/h avec celui d'un cadre financier salarié. Rentable quand le besoin est de quelques jours par mois.",
- kind="service", service=("RAF et DAF externalisée à temps partagé", "Direction administrative et financière externalisée"),
+ kind="service", service=("RAF et DAF indépendante", "Direction administrative et financière externalisée"),
  faq=[("Combien coûte une RAF externalisée ?", "Chez Excellya, 40 € HT de l'heure, soit 48 € TTC, au temps réel. Une à deux journées par mois représentent 280 à 560 € HT."),
       ("Est-ce moins cher qu'un recrutement ?", "Quand le besoin est de quelques jours par mois, oui : vous ne payez que les heures utiles, sans recrutement, sans poste à équiper et sans charges sur un temps plein."),
       ("La TVA est-elle récupérable ?", "Oui, si votre entreprise est assujettie à la TVA. C'est alors le prix hors taxes qu'il faut comparer.")])
@@ -90,7 +90,7 @@ for k, v in LIEUX.items():
     key = "raf-externalise-" + k
     if v["kind"] == "ville":
         P[key] = dict(title=f"RAF et DAF externalisée à {v['nom']} ({v['cp']}) | Excellya",
-          desc=f"RAF et DAF externalisée à {v['nom']} : trésorerie, prévisionnel, tableaux de bord, contrôle de gestion, clôtures. À temps partagé, sur site ou à distance, 40 € HT/h."[:160],
+          desc=f"RAF et DAF externalisée à {v['nom']} : trésorerie, prévisionnel, tableaux de bord, contrôle de gestion, clôtures. Indépendante, sur site ou à distance, 40 € HT/h."[:160],
           kind="service", city=k, crumbs=[("Villes", "/rennes-metropole")],
           service=(f"RAF et DAF externalisée à {v['nom']}", "Direction administrative et financière externalisée"), faq=v["faq"])
     else:
@@ -101,10 +101,10 @@ for k, v in LIEUX.items():
 # descriptions écrites à la main pour les pôles
 P["raf-externalise-eurorennes"]["desc"] = "RAF et DAF externalisée pour les sièges, directions régionales et cabinets d'EuroRennes : reporting groupe, clôtures, audits, rentabilité des dossiers."
 P["raf-externalise-la-courrouze"]["desc"] = "RAF et DAF externalisée à La Courrouze (Saint-Jacques-de-la-Lande) : missions financières ponctuelles pour grands comptes, suivi régulier pour petites équipes."
-P["raf-externalise-atalante"]["desc"] = "DAF à temps partagé pour les start-up d'Atalante Beaulieu et ViaSilva : prévisionnel, autonomie de trésorerie, suivi des financements, reporting investisseurs."
+P["raf-externalise-atalante"]["desc"] = "DAF indépendante pour les start-up d'Atalante Beaulieu et ViaSilva : prévisionnel, autonomie de trésorerie, suivi des financements, reporting investisseurs."
 P["raf-externalise-champeaux-route-de-lorient"]["desc"] = "RAF externalisée pour les PME et agences d'Atalante Champeaux et de la route de Lorient : contrôle de gestion, tableaux de bord, revue des coûts, reporting siège."
 P["raf-externalise-laval-gare"]["desc"] = "RAF et DAF externalisée pour les sièges, agences et sociétés de services du quartier de la gare de Laval, à 20 minutes de Port-Brillet. 40 € HT/h."
-P["raf-externalise-atalante"]["title"] = "DAF à temps partagé start-up Atalante, ViaSilva | Excellya"
+P["raf-externalise-atalante"]["title"] = "DAF indépendante start-up Atalante, ViaSilva | Excellya"
 P["raf-externalise-eurorennes"]["title"] = "RAF / DAF externalisée EuroRennes, quartier gare | Excellya"
 
 # Services × ville conservés

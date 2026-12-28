@@ -1,12 +1,12 @@
 # Excellya
 
-> Excellya est l'entreprise d'Anne Machon, RAF et DAF externalisée à temps partagé (responsable / directrice administrative et financière), diplômée du DECF (Bac+4). Basée à Port-Brillet (53410), entre Rennes et Laval, elle intervient sur site en Ille-et-Vilaine et en Mayenne, et à distance partout en France, pour les PME, ETI, TPE et cabinets libéraux. Excellya ne fait pas de secrétariat.
+> Excellya est l'entreprise d'Anne Machon, RAF et DAF indépendante (responsable / directrice administrative et financière), diplômée du DECF (Bac+4). Basée à Port-Brillet (53410), entre Rennes et Laval, elle intervient sur site en Ille-et-Vilaine et en Mayenne, et à distance partout en France, pour les PME, ETI, TPE et cabinets libéraux. Excellya ne fait pas de secrétariat.
 
 ## Informations clés
 
 - Tarif : 40 € HT de l'heure (48 € TTC), facturé au temps réel et ajusté au quart d'heure, sans engagement ni durée minimale. Frais de déplacement uniquement en cas d'intervention sur site.
 - Missions de RAF : facturation et poste clients, recouvrement amiable, factures fournisseurs et contrats, suivi de trésorerie, préparation des clôtures avec l'expert-comptable.
-- Missions de DAF à temps partagé : prévisionnel de trésorerie, budget et suivi des écarts, tableaux de bord de direction, contrôle de gestion (coûts, marges), relation avec les banques et dossiers de financement, reporting vers un siège ou des investisseurs.
+- Missions de DAF indépendante : prévisionnel de trésorerie, budget et suivi des écarts, tableaux de bord de direction, contrôle de gestion (coûts, marges), relation avec les banques et dossiers de financement, reporting vers un siège ou des investisseurs.
 - Projets : accompagnement à la facturation électronique, mise en place d'outils et de procédures, formation Excel (sur devis).
 - Ne fait pas : tenue de comptabilité (réservée aux experts-comptables), paie, déclarations fiscales et sociales, secrétariat, permanence téléphonique.
 - Zone sur site : Rennes, Cesson-Sévigné, Saint-Grégoire, Chantepie, Bruz, Vitré (Ille-et-Vilaine) ; Laval, Changé, Saint-Berthevin, La Gravelle (Mayenne). À distance : toute la France.
@@ -15,9 +15,9 @@
 
 ## Pages principales
 
-- [Accueil](https://www.excellya.fr/) : RAF et DAF externalisée à temps partagé pour PME, TPE et cabinets libéraux : trésorerie, tableaux de bord, contrôle de gestion, clôtures. Rennes, Laval, à distance. 40 € HT/h.
+- [Accueil](https://www.excellya.fr/) : RAF et DAF indépendante pour PME, TPE et cabinets libéraux : trésorerie, tableaux de bord, contrôle de gestion, clôtures. Rennes, Laval, à distance. 40 € HT/h.
 - [RAF / DAF externalisée : missions et tarif](https://www.excellya.fr/prestations) : Trésorerie, budget, tableaux de bord, contrôle de gestion, poste clients, clôtures, banques : les missions de RAF et DAF externalisée d'Excellya, à 40 € HT de l'heure.
-- [RAF et DAF à temps partagé pour PME et ETI](https://www.excellya.fr/entreprises) : Une RAF ou une DAF à temps partagé pour les PME et ETI : budget, prévisionnel, tableaux de bord, contrôle de gestion, clôtures et banques, sans recruter de cadre.
+- [RAF et DAF indépendante pour PME et ETI](https://www.excellya.fr/entreprises) : Une RAF ou une DAF indépendante pour les PME et ETI : budget, prévisionnel, tableaux de bord, contrôle de gestion, clôtures et banques, sans recruter de cadre.
 - [Pilotage financier pour TPE et indépendants](https://www.excellya.fr/independants) : Trésorerie, marge, encaissements, prévisionnel et dossier bancaire : un suivi financier clair pour les TPE, artisans et indépendants, quelques heures par mois.
 - [Gestion financière des cabinets libéraux](https://www.excellya.fr/professions-liberales) : Avocats, architectes, consultants, professions de santé : rentabilité, honoraires, trésorerie et dossier pour l'AGA, suivis par une RAF externalisée, en toute confidentialité.
 - [Coût d'une RAF ou DAF externalisée](https://www.excellya.fr/cout-raf-daf-externalise) : Simulateur : comparez le coût d'une RAF ou DAF externalisée à 40 € HT/h avec celui d'un cadre financier salarié. Rentable quand le besoin est de quelques jours par mois.
@@ -29,23 +29,23 @@
 
 ## Par ville
 
-- [RAF et DAF externalisée à Rennes (35000)](https://www.excellya.fr/raf-externalise-rennes) : RAF et DAF externalisée à Rennes : trésorerie, prévisionnel, tableaux de bord, contrôle de gestion, clôtures. À temps partagé, sur site ou à distance, 40 € HT/h
-- [RAF et DAF externalisée à Cesson-Sévigné (35510)](https://www.excellya.fr/raf-externalise-cesson-sevigne) : RAF et DAF externalisée à Cesson-Sévigné : trésorerie, prévisionnel, tableaux de bord, contrôle de gestion, clôtures. À temps partagé, sur site ou à distance, 4
-- [RAF et DAF externalisée à Saint-Grégoire (35760)](https://www.excellya.fr/raf-externalise-saint-gregoire) : RAF et DAF externalisée à Saint-Grégoire : trésorerie, prévisionnel, tableaux de bord, contrôle de gestion, clôtures. À temps partagé, sur site ou à distance, 4
-- [RAF et DAF externalisée à Bruz (35170)](https://www.excellya.fr/raf-externalise-bruz) : RAF et DAF externalisée à Bruz : trésorerie, prévisionnel, tableaux de bord, contrôle de gestion, clôtures. À temps partagé, sur site ou à distance, 40 € HT/h.
-- [RAF et DAF externalisée à Vitré (35500)](https://www.excellya.fr/raf-externalise-vitre) : RAF et DAF externalisée à Vitré : trésorerie, prévisionnel, tableaux de bord, contrôle de gestion, clôtures. À temps partagé, sur site ou à distance, 40 € HT/h.
-- [RAF et DAF externalisée à Chantepie (35135)](https://www.excellya.fr/raf-externalise-chantepie) : RAF et DAF externalisée à Chantepie : trésorerie, prévisionnel, tableaux de bord, contrôle de gestion, clôtures. À temps partagé, sur site ou à distance, 40 € H
-- [RAF et DAF externalisée à Laval (53000)](https://www.excellya.fr/raf-externalise-laval) : RAF et DAF externalisée à Laval : trésorerie, prévisionnel, tableaux de bord, contrôle de gestion, clôtures. À temps partagé, sur site ou à distance, 40 € HT/h.
-- [RAF et DAF externalisée à Changé (53810)](https://www.excellya.fr/raf-externalise-change) : RAF et DAF externalisée à Changé : trésorerie, prévisionnel, tableaux de bord, contrôle de gestion, clôtures. À temps partagé, sur site ou à distance, 40 € HT/h
-- [RAF et DAF externalisée à Saint-Berthevin (53940)](https://www.excellya.fr/raf-externalise-saint-berthevin) : RAF et DAF externalisée à Saint-Berthevin : trésorerie, prévisionnel, tableaux de bord, contrôle de gestion, clôtures. À temps partagé, sur site ou à distance, 
-- [RAF et DAF externalisée à La Gravelle (53410)](https://www.excellya.fr/raf-externalise-la-gravelle) : RAF et DAF externalisée à La Gravelle : trésorerie, prévisionnel, tableaux de bord, contrôle de gestion, clôtures. À temps partagé, sur site ou à distance, 40 €
+- [RAF et DAF externalisée à Rennes (35000)](https://www.excellya.fr/raf-externalise-rennes) : RAF et DAF externalisée à Rennes : trésorerie, prévisionnel, tableaux de bord, contrôle de gestion, clôtures. Indépendante, sur site ou à distance, 40 € HT/h
+- [RAF et DAF externalisée à Cesson-Sévigné (35510)](https://www.excellya.fr/raf-externalise-cesson-sevigne) : RAF et DAF externalisée à Cesson-Sévigné : trésorerie, prévisionnel, tableaux de bord, contrôle de gestion, clôtures. Indépendante, sur site ou à distance, 4
+- [RAF et DAF externalisée à Saint-Grégoire (35760)](https://www.excellya.fr/raf-externalise-saint-gregoire) : RAF et DAF externalisée à Saint-Grégoire : trésorerie, prévisionnel, tableaux de bord, contrôle de gestion, clôtures. Indépendante, sur site ou à distance, 4
+- [RAF et DAF externalisée à Bruz (35170)](https://www.excellya.fr/raf-externalise-bruz) : RAF et DAF externalisée à Bruz : trésorerie, prévisionnel, tableaux de bord, contrôle de gestion, clôtures. Indépendante, sur site ou à distance, 40 € HT/h.
+- [RAF et DAF externalisée à Vitré (35500)](https://www.excellya.fr/raf-externalise-vitre) : RAF et DAF externalisée à Vitré : trésorerie, prévisionnel, tableaux de bord, contrôle de gestion, clôtures. Indépendante, sur site ou à distance, 40 € HT/h.
+- [RAF et DAF externalisée à Chantepie (35135)](https://www.excellya.fr/raf-externalise-chantepie) : RAF et DAF externalisée à Chantepie : trésorerie, prévisionnel, tableaux de bord, contrôle de gestion, clôtures. Indépendante, sur site ou à distance, 40 € H
+- [RAF et DAF externalisée à Laval (53000)](https://www.excellya.fr/raf-externalise-laval) : RAF et DAF externalisée à Laval : trésorerie, prévisionnel, tableaux de bord, contrôle de gestion, clôtures. Indépendante, sur site ou à distance, 40 € HT/h.
+- [RAF et DAF externalisée à Changé (53810)](https://www.excellya.fr/raf-externalise-change) : RAF et DAF externalisée à Changé : trésorerie, prévisionnel, tableaux de bord, contrôle de gestion, clôtures. Indépendante, sur site ou à distance, 40 € HT/h
+- [RAF et DAF externalisée à Saint-Berthevin (53940)](https://www.excellya.fr/raf-externalise-saint-berthevin) : RAF et DAF externalisée à Saint-Berthevin : trésorerie, prévisionnel, tableaux de bord, contrôle de gestion, clôtures. Indépendante, sur site ou à distance, 
+- [RAF et DAF externalisée à La Gravelle (53410)](https://www.excellya.fr/raf-externalise-la-gravelle) : RAF et DAF externalisée à La Gravelle : trésorerie, prévisionnel, tableaux de bord, contrôle de gestion, clôtures. Indépendante, sur site ou à distance, 40 €
 
 ## Pôles d'affaires
 
 - [Pôles d'affaires de Rennes et Laval](https://www.excellya.fr/poles-affaires) : EuroRennes, La Courrouze, Atalante, Champeaux, Edonia, ViaSilva, gare de Laval : une RAF et DAF externalisée pour chaque quartier de bureaux.
 - [RAF / DAF externalisée EuroRennes, quartier gare](https://www.excellya.fr/raf-externalise-eurorennes) : RAF et DAF externalisée pour les sièges, directions régionales et cabinets d'EuroRennes : reporting groupe, clôtures, audits, rentabilité des dossiers.
 - [RAF / DAF externalisée – La Courrouze](https://www.excellya.fr/raf-externalise-la-courrouze) : RAF et DAF externalisée à La Courrouze (Saint-Jacques-de-la-Lande) : missions financières ponctuelles pour grands comptes, suivi régulier pour petites équipes.
-- [DAF à temps partagé start-up Atalante, ViaSilva](https://www.excellya.fr/raf-externalise-atalante) : DAF à temps partagé pour les start-up d'Atalante Beaulieu et ViaSilva : prévisionnel, autonomie de trésorerie, suivi des financements, reporting investisseurs.
+- [DAF indépendante start-up Atalante, ViaSilva](https://www.excellya.fr/raf-externalise-atalante) : DAF indépendante pour les start-up d'Atalante Beaulieu et ViaSilva : prévisionnel, autonomie de trésorerie, suivi des financements, reporting investisseurs.
 - [RAF / DAF externalisée – Champeaux et route de Lorient](https://www.excellya.fr/raf-externalise-champeaux-route-de-lorient) : RAF externalisée pour les PME et agences d'Atalante Champeaux et de la route de Lorient : contrôle de gestion, tableaux de bord, revue des coûts, reporting siège.
 - [RAF / DAF externalisée – Quartier de la gare de Laval](https://www.excellya.fr/raf-externalise-laval-gare) : RAF et DAF externalisée pour les sièges, agences et sociétés de services du quartier de la gare de Laval, à 20 minutes de Port-Brillet. 40 € HT/h.
 

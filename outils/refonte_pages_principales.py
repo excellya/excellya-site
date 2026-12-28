@@ -17,7 +17,7 @@ set_main("index.html", '''<section class="view photo" id="v-accueil">
   <div class="wrap hero">
     <div class="stack">
       <span class="ref">Rennes · Laval · Partout en France à distance</span>
-      <h1>RAF et DAF externalisée à temps partagé</h1>
+      <h1>RAF et DAF indépendante</h1>
       <p class="lead">Je prends en charge la fonction administrative et financière de votre entreprise quelques heures par mois : trésorerie et prévisionnel, tableaux de bord, contrôle de gestion, poste clients, préparation des clôtures avec votre expert-comptable. Pour les PME, ETI, TPE et cabinets libéraux de Rennes, Cesson-Sévigné, Saint-Grégoire, Laval, et <b>partout en France à distance</b>.</p>
       <div class="cta-row">
         <a class="btn solid" href="/contact">Demander un devis gratuit</a>
@@ -54,8 +54,8 @@ set_main("index.html", '''<section class="view photo" id="v-accueil">
     <div class="grid3">
       <article class="card audience">
         <h3>PME et ETI</h3>
-        <p>Prévisionnel, budget, tableaux de bord, contrôle de gestion, clôtures : une RAF ou une DAF à temps partagé, sans recruter de cadre.</p>
-        <a class="more" href="/entreprises">La RAF / DAF à temps partagé →</a>
+        <p>Prévisionnel, budget, tableaux de bord, contrôle de gestion, clôtures : une RAF ou une DAF indépendante, sans recruter de cadre.</p>
+        <a class="more" href="/entreprises">La RAF / DAF indépendante →</a>
       </article>
       <article class="card audience">
         <h3>TPE et indépendants</h3>
@@ -77,7 +77,7 @@ set_main("index.html", '''<section class="view photo" id="v-accueil">
     </div>
     <div class="grid2">
       <div class="card"><h3>RAF externalisée</h3><p>La responsable administrative et financière organise et tient la gestion au quotidien.</p><ul><li>Facturation, poste clients, recouvrement amiable</li><li>Factures fournisseurs, contrats, frais</li><li>Suivi de trésorerie et rapprochements bancaires</li><li>Préparation des clôtures avec l'expert-comptable</li></ul></div>
-      <div class="card"><h3>DAF à temps partagé</h3><p>La directrice administrative et financière ajoute le pilotage et l'aide à la décision.</p><ul><li>Prévisionnel de trésorerie et budget annuel</li><li>Tableaux de bord et indicateurs de direction</li><li>Contrôle de gestion : coûts, marges, écarts</li><li>Relation avec les banques et dossiers de financement</li></ul></div>
+      <div class="card"><h3>DAF indépendante</h3><p>La directrice administrative et financière ajoute le pilotage et l'aide à la décision.</p><ul><li>Prévisionnel de trésorerie et budget annuel</li><li>Tableaux de bord et indicateurs de direction</li><li>Contrôle de gestion : coûts, marges, écarts</li><li>Relation avec les banques et dossiers de financement</li></ul></div>
     </div>
   </div>
 
@@ -181,7 +181,7 @@ set_main("entreprises.html", '''<section class="view" id="v-entreprises">
   <div class="wrap">
     <div class="sec-head">
       <span class="ref">PME · ETI · Sièges régionaux</span>
-      <h1>RAF et DAF à temps partagé pour les PME et ETI</h1>
+      <h1>RAF et DAF indépendante pour les PME et ETI</h1>
       <p class="lead">Votre entreprise a besoin d'un pilotage financier sérieux, sans justifier un directeur administratif et financier à temps plein. Je prends ce rôle quelques heures par mois, en lien avec la direction et l'expert-comptable.</p>
     </div>
     <div class="grid2">
@@ -192,8 +192,8 @@ set_main("entreprises.html", '''<section class="view" id="v-entreprises">
     </div>
     <div class="grid2 block">
       <div class="stack">
-        <h2>Pourquoi une fonction financière à temps partagé</h2>
-        <p>Un cadre financier à temps plein représente un coût important pour une PME, alors que le besoin réel est souvent de quelques jours par mois. Le temps partagé vous donne ce niveau d'expertise au juste volume, sans recrutement ni période d'essai.</p>
+        <h2>Pourquoi faire appel à une RAF ou DAF indépendante</h2>
+        <p>Un cadre financier à temps plein représente un coût important pour une PME, alors que le besoin réel est souvent de quelques jours par mois. Faire appel à une indépendante vous donne ce niveau d'expertise au juste volume, sans recrutement ni période d'essai.</p>
         <p>J'ai travaillé en PME (informatique, énergies renouvelables, commerce), en association et en cabinet comptable, et je suis diplômée du DECF (Bac+4) : je m'intègre vite à vos process et je parle le même langage que votre expert-comptable.</p>
       </div>
       <div class="fiche">
@@ -258,7 +258,7 @@ set_main("professions-liberales.html", '''<section class="view" id="v-profession
 FAQ = [
  ("Qu'est-ce qu'une RAF ou une DAF externalisée ?", "C'est une responsable ou une directrice administrative et financière qui intervient quelques heures par mois dans votre entreprise, comme prestataire. Elle tient la fonction financière (trésorerie, tableaux de bord, contrôle de gestion, clôtures) sans que vous ayez à recruter un cadre à temps plein."),
  ("Quelle différence entre RAF et DAF ?", "La RAF organise et suit la gestion au quotidien : facturation, poste clients, fournisseurs, trésorerie, clôtures. La DAF ajoute le pilotage et l'aide à la décision : prévisionnel, budget, contrôle de gestion, relation avec les banques. Excellya propose les deux, selon vos besoins."),
- ("Combien coûte une RAF ou une DAF à temps partagé ?", f"Le tarif d'Excellya est de {TARIF_TXT}. Une PME prévoit souvent une à deux journées par mois."),
+ ("Combien coûte une RAF ou une DAF indépendante ?", f"Le tarif d'Excellya est de {TARIF_TXT}. Une PME prévoit souvent une à deux journées par mois."),
  ("Y a-t-il une durée minimale ou un engagement ?", "Non. Une mission ponctuelle (un prévisionnel, une clôture, un tableau de bord) est possible, comme un suivi mensuel."),
  ("Pouvez-vous tenir ma comptabilité ?", "Non. La tenue de la comptabilité est réservée aux experts-comptables (ordonnance du 19 septembre 1945). Anne Machon travaille avec votre cabinet : elle prépare les pièces, suit les chiffres entre deux bilans et fait l'interface."),
  ("Faites-vous du secrétariat ?", "Non. Excellya intervient sur la fonction administrative et financière : pilotage, trésorerie, contrôle de gestion, gestion du poste clients et des fournisseurs. Le secrétariat et la permanence téléphonique ne font pas partie des missions."),
@@ -280,7 +280,7 @@ set_main("faq.html", f'''<section class="view" id="v-faq">
 # ---------- QUI SUIS-JE ----------
 s = rd("qui-suis-je.html")
 s = s.replace("J'accompagne toutes les structures dans leur gestion administrative, du secrétariat à la mission de RAF externalisée, en passant par la formation Excel appliquée à l'entreprise.",
-              "J'interviens comme RAF et DAF externalisée à temps partagé : trésorerie, tableaux de bord, contrôle de gestion, préparation des clôtures, et formation Excel appliquée à l'entreprise.")
+              "J'interviens comme RAF et DAF indépendante : trésorerie, tableaux de bord, contrôle de gestion, préparation des clôtures, et formation Excel appliquée à l'entreprise.")
 s = s.replace("trop de dirigeants font des doubles journées pour tenir leur administratif, et trop de PME ont des besoins non couverts sans atteindre le seuil d'embauche.",
               "trop de dirigeants pilotent leur entreprise sans chiffres fiables, et trop de PME ont besoin d'une fonction financière sans pouvoir recruter un cadre à temps plein.")
 wr("qui-suis-je.html", s)

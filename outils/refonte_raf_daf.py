@@ -65,8 +65,8 @@ def write_page(slug, main):
 for k, d in LIEUX.items():
     slug = "raf-externalise-" + k
     if d["kind"] == "ville":
-        rows = [("Pour qui", "PME, ETI, TPE, sièges et cabinets libéraux"), ("Rôle", "RAF et DAF à temps partagé : pilotage financier et gestion administrative"), ("Zone", f"{d['nom']} et alentours, sur site ou à distance"), ("Tarif", "40 € HT de l'heure, sans engagement"), ("Interlocutrice", "Anne Machon, DECF (Bac+4)")]
-        left = f"""        <h2>Une fonction financière à temps partagé</h2>
+        rows = [("Pour qui", "PME, ETI, TPE, sièges et cabinets libéraux"), ("Rôle", "RAF et DAF indépendante : pilotage financier et gestion administrative"), ("Zone", f"{d['nom']} et alentours, sur site ou à distance"), ("Tarif", "40 € HT de l'heure, sans engagement"), ("Interlocutrice", "Anne Machon, DECF (Bac+4)")]
+        left = f"""        <h2>Une direction financière indépendante</h2>
         <p>Une PME a besoin de chiffres fiables pour décider, sans forcément pouvoir financer un directeur administratif et financier à temps plein. Je prends ce rôle quelques heures par mois : je structure le suivi, je tiens les outils à jour et je présente les chiffres à la direction.</p>
         <h2>{d['local_titre']}</h2>
         {d['local']}

@@ -10,7 +10,7 @@ ORG = D + "/#entreprise"; PERSON = D + "/#anne-machon"; SITE = D + "/#site"
 def esc(s): return html.escape(s, quote=True)
 def text(x): return re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', x))).strip()
 
-SERVICES = ["RAF externalisée à temps partagé", "DAF à temps partagé", "Prévisionnel et suivi de trésorerie", "Tableaux de bord et contrôle de gestion",
+SERVICES = ["RAF indépendante", "DAF indépendante", "Prévisionnel et suivi de trésorerie", "Tableaux de bord et contrôle de gestion",
             "Gestion du poste clients et recouvrement amiable", "Préparation des clôtures avec l'expert-comptable",
             "Accompagnement à la facturation électronique", "Formation Excel en entreprise"]
 AREAS = [{"@type": "City", "name": v, "containedInPlace": {"@type": "AdministrativeArea", "name": d}} for v, cp, d in CITIES.values()] + \
@@ -19,7 +19,7 @@ PRICE = {"@type": "UnitPriceSpecification", "price": 40, "priceCurrency": "EUR",
 
 org = {"@type": ["ProfessionalService", "LocalBusiness"], "@id": ORG, "name": "Excellya",
        "alternateName": "Excellya – Anne Machon, RAF et DAF externalisée",
-       "description": "RAF et DAF externalisée à temps partagé pour PME, ETI, TPE et cabinets libéraux : trésorerie, tableaux de bord, contrôle de gestion, clôtures. Interventions sur site en Ille-et-Vilaine et en Mayenne (Rennes, Laval), et à distance partout en France.",
+       "description": "RAF et DAF indépendante pour PME, ETI, TPE et cabinets libéraux : trésorerie, tableaux de bord, contrôle de gestion, clôtures. Interventions sur site en Ille-et-Vilaine et en Mayenne (Rennes, Laval), et à distance partout en France.",
        "url": D + "/", "logo": D + "/logo.png", "image": D + "/og-image.jpg",
        "telephone": "+33 6 77 16 04 58", "email": "contact.excellya@gmail.com",
        "address": {"@type": "PostalAddress", "addressLocality": "Port-Brillet", "postalCode": "53410", "addressRegion": "Pays de la Loire", "addressCountry": "FR"},
@@ -29,7 +29,7 @@ org = {"@type": ["ProfessionalService", "LocalBusiness"], "@id": ORG, "name": "E
        "identifier": {"@type": "PropertyValue", "propertyID": "SIRET", "value": "91025845800025"},
        "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Prestations Excellya", "itemListElement": [
            {"@type": "Offer", "itemOffered": {"@type": "Service", "name": s}, "priceSpecification": PRICE} for s in SERVICES]}}
-person = {"@type": "Person", "@id": PERSON, "name": "Anne Machon", "jobTitle": "RAF et DAF externalisée à temps partagé",
+person = {"@type": "Person", "@id": PERSON, "name": "Anne Machon", "jobTitle": "RAF et DAF indépendante",
           "worksFor": {"@id": ORG}, "url": D + "/qui-suis-je", "sameAs": [LINKEDIN],
           "hasCredential": {"@type": "EducationalOccupationalCredential", "name": "DECF – Diplôme d'études comptables et financières", "credentialCategory": "Diplôme de niveau Bac+4"},
           "knowsAbout": ["Gestion financière", "Comptabilité d'entreprise", "Contrôle de gestion", "Trésorerie", "Microsoft Excel"]}
