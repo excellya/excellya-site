@@ -1,69 +1,67 @@
 # Excellya
 
-> Excellya est l'entreprise d'Anne Machon, assistante administrative indépendante et RAF externalisée (responsable administrative et financière à temps partagé), diplômée du DECF (Bac+4). Basée à Port-Brillet (53410), entre Rennes et Laval, elle intervient sur site en Ille-et-Vilaine et en Mayenne, et à distance partout en France, pour les PME, grandes entreprises, indépendants, artisans et professions libérales.
+> Excellya est l'entreprise d'Anne Machon, RAF et DAF externalisée à temps partagé (responsable / directrice administrative et financière), diplômée du DECF (Bac+4). Basée à Port-Brillet (53410), entre Rennes et Laval, elle intervient sur site en Ille-et-Vilaine et en Mayenne, et à distance partout en France, pour les PME, ETI, TPE et cabinets libéraux. Excellya ne fait pas de secrétariat.
 
 ## Informations clés
 
 - Tarif : 40 € HT de l'heure (48 € TTC), facturé au temps réel et ajusté au quart d'heure, sans engagement ni durée minimale. Frais de déplacement uniquement en cas d'intervention sur site.
-- Prestations : facturation et relance des impayés, contrôle des factures fournisseurs, suivi de trésorerie, tableaux de bord, analyse des coûts, préparation du dossier de bilan pour l'expert-comptable, classement et archivage, reporting chiffré (dont QSE), accompagnement à la facturation électronique, formation Excel (sur devis).
-- Ne fait pas : tenue de comptabilité (réservée aux experts-comptables), bulletins de salaire, déclarations fiscales et sociales, permanence téléphonique.
-- Zone sur site : Rennes, Cesson-Sévigné, Chantepie, Saint-Grégoire, Bruz, Vitré (Ille-et-Vilaine) ; Laval, Changé, Saint-Berthevin, La Gravelle (Mayenne) et communes voisines. À distance : toute la France.
+- Missions de RAF : facturation et poste clients, recouvrement amiable, factures fournisseurs et contrats, suivi de trésorerie, préparation des clôtures avec l'expert-comptable.
+- Missions de DAF à temps partagé : prévisionnel de trésorerie, budget et suivi des écarts, tableaux de bord de direction, contrôle de gestion (coûts, marges), relation avec les banques et dossiers de financement, reporting vers un siège ou des investisseurs.
+- Projets : accompagnement à la facturation électronique, mise en place d'outils et de procédures, formation Excel (sur devis).
+- Ne fait pas : tenue de comptabilité (réservée aux experts-comptables), paie, déclarations fiscales et sociales, secrétariat, permanence téléphonique.
+- Zone sur site : Rennes, Cesson-Sévigné, Saint-Grégoire, Chantepie, Bruz, Vitré (Ille-et-Vilaine) ; Laval, Changé, Saint-Berthevin, La Gravelle (Mayenne). À distance : toute la France.
 - Contact : 06 77 16 04 58 · contact.excellya@gmail.com · https://www.excellya.fr/contact
 - Entreprise individuelle Anne Machon, SIRET 910 258 458 00025.
 
 ## Pages principales
 
-- [Accueil](https://www.excellya.fr/) : Gestion administrative externalisée, RAF à temps partagé et formation Excel pour PME, indépendants et libéraux. Rennes, Laval et partout en France à distance. 40 € HT/h.
-- [Tarifs assistante administrative : 40 € HT/h](https://www.excellya.fr/prestations) : Facturation, relances, trésorerie, tableaux de bord, préparation des bilans, formation Excel : toutes les prestations d'Excellya à 40 € HT de l'heure, sans engagement.
-- [Coût d'une assistante administrative externalisée](https://www.excellya.fr/cout-assistante-externalisee) : Simulateur gratuit : comparez le coût d'une assistante externalisée à 40 € HT/h avec celui d'un salarié. Rentable en dessous d'un mi-temps ou pour un besoin irrégulier.
+- [Accueil](https://www.excellya.fr/) : RAF et DAF externalisée à temps partagé pour PME, TPE et cabinets libéraux : trésorerie, tableaux de bord, contrôle de gestion, clôtures. Rennes, Laval, à distance. 40 € HT/h.
+- [RAF / DAF externalisée : missions et tarif](https://www.excellya.fr/prestations) : Trésorerie, budget, tableaux de bord, contrôle de gestion, poste clients, clôtures, banques : les missions de RAF et DAF externalisée d'Excellya, à 40 € HT de l'heure.
+- [RAF et DAF à temps partagé pour PME et ETI](https://www.excellya.fr/entreprises) : Une RAF ou une DAF à temps partagé pour les PME et ETI : budget, prévisionnel, tableaux de bord, contrôle de gestion, clôtures et banques, sans recruter de cadre.
+- [Pilotage financier pour TPE et indépendants](https://www.excellya.fr/independants) : Trésorerie, marge, encaissements, prévisionnel et dossier bancaire : un suivi financier clair pour les TPE, artisans et indépendants, quelques heures par mois.
+- [Gestion financière des cabinets libéraux](https://www.excellya.fr/professions-liberales) : Avocats, architectes, consultants, professions de santé : rentabilité, honoraires, trésorerie et dossier pour l'AGA, suivis par une RAF externalisée, en toute confidentialité.
+- [Coût d'une RAF ou DAF externalisée](https://www.excellya.fr/cout-raf-daf-externalise) : Simulateur : comparez le coût d'une RAF ou DAF externalisée à 40 € HT/h avec celui d'un cadre financier salarié. Rentable quand le besoin est de quelques jours par mois.
 - [Facturation électronique 2026-2027 : accompagnement](https://www.excellya.fr/facturation-electronique) : Réception obligatoire depuis septembre 2026, émission pour les PME en septembre 2027 : Excellya vous aide à choisir une plateforme agréée et à adapter vos factures.
-- [Formation Excel pour entreprises, Rennes et Laval](https://www.excellya.fr/formation-excel) : Formation Excel sur vos propres fichiers : formules de gestion, tableaux croisés dynamiques, tableaux de bord. Individuel ou petit groupe, sur site ou en visio.
-- [Assistante administrative externalisée pour PME](https://www.excellya.fr/entreprises) : Renfort administratif pour PME et grandes entreprises : absorber un pic, couvrir une absence, RAF externalisée à temps partagé, reporting. À Rennes, Laval ou à distance.
-- [Secrétaire indépendante pour artisans et TPE](https://www.excellya.fr/independants) : Devis, factures, relances d'impayés et dossier pour le comptable : confiez votre administratif à une secrétaire indépendante, même une heure par mois. 40 € HT/h.
-- [Assistante pour professions libérales, Rennes](https://www.excellya.fr/professions-liberales) : Médecins, kinés, avocats, architectes, consultants : suivi des honoraires, organismes, courriers, archivage et dossier pour votre AGA, en toute confidentialité.
-- [Anne Machon, assistante administrative (DECF)](https://www.excellya.fr/qui-suis-je) : Diplômée du DECF (Bac+4) en 2005, Anne Machon a exercé en cabinet comptable, en association et en PME avant de créer Excellya, à Port-Brillet entre Rennes et Laval.
-- [FAQ assistante administrative indépendante](https://www.excellya.fr/faq) : Tarif, engagement, comptabilité, déplacements, travail à distance : les réponses aux questions fréquentes sur l'externalisation administrative avec Excellya.
-- [Devis assistante administrative indépendante](https://www.excellya.fr/contact) : Demandez un devis gratuit à Anne Machon, assistante administrative indépendante : 06 77 16 04 58 ou contact.excellya@gmail.com. Rennes, Laval et à distance.
+- [Formation Excel pour entreprises, Rennes et Laval](https://www.excellya.fr/formation-excel) : Formation Excel sur vos propres fichiers : formules de gestion, tableaux croisés dynamiques, tableaux de bord financiers. Individuel ou petit groupe, sur site ou en visio.
+- [Anne Machon, RAF et DAF externalisée (DECF)](https://www.excellya.fr/qui-suis-je) : Diplômée du DECF (Bac+4) en 2005, Anne Machon a exercé en cabinet comptable, en association et en PME avant de créer Excellya, RAF et DAF externalisée entre Rennes et Laval.
+- [FAQ RAF et DAF externalisée](https://www.excellya.fr/faq) : RAF ou DAF, tarif, engagement, comptabilité, travail à distance : les réponses aux questions fréquentes sur la fonction financière externalisée avec Excellya.
+- [Devis RAF / DAF externalisée](https://www.excellya.fr/contact) : Demandez un devis à Anne Machon, RAF et DAF externalisée : 06 77 16 04 58 ou contact.excellya@gmail.com. Rennes, Laval et à distance partout en France.
 
-## Pages par ville
+## Par ville
 
-- [Assistante administrative à Rennes](https://www.excellya.fr/assistante-administrative-rennes)
-- [Assistante administrative à Cesson-Sévigné](https://www.excellya.fr/assistante-administrative-cesson-sevigne)
-- [Assistante administrative à Saint-Grégoire](https://www.excellya.fr/assistante-administrative-saint-gregoire)
-- [Assistante administrative à Bruz](https://www.excellya.fr/assistante-administrative-bruz)
-- [Assistante administrative à Vitré](https://www.excellya.fr/assistante-administrative-vitre)
-- [Assistante administrative à Chantepie](https://www.excellya.fr/assistante-administrative-chantepie)
-- [Assistante administrative à Laval](https://www.excellya.fr/assistante-administrative-laval)
-- [Assistante administrative à Changé](https://www.excellya.fr/assistante-administrative-change)
-- [Assistante administrative à Saint-Berthevin](https://www.excellya.fr/assistante-administrative-saint-berthevin)
-- [Assistante administrative à La Gravelle](https://www.excellya.fr/assistante-administrative-la-gravelle)
-- [Formation Excel à Rennes](https://www.excellya.fr/formation-excel-rennes)
-- [Formation Excel à Cesson-Sévigné](https://www.excellya.fr/formation-excel-cesson-sevigne)
-- [Formation Excel à Saint-Grégoire](https://www.excellya.fr/formation-excel-saint-gregoire)
-- [Formation Excel à Bruz](https://www.excellya.fr/formation-excel-bruz)
-- [Formation Excel à Vitré](https://www.excellya.fr/formation-excel-vitre)
+- [RAF et DAF externalisée à Rennes (35000)](https://www.excellya.fr/raf-externalise-rennes) : RAF et DAF externalisée à Rennes : trésorerie, prévisionnel, tableaux de bord, contrôle de gestion, clôtures. À temps partagé, sur site ou à distance, 40 € HT/h
+- [RAF et DAF externalisée à Cesson-Sévigné (35510)](https://www.excellya.fr/raf-externalise-cesson-sevigne) : RAF et DAF externalisée à Cesson-Sévigné : trésorerie, prévisionnel, tableaux de bord, contrôle de gestion, clôtures. À temps partagé, sur site ou à distance, 4
+- [RAF et DAF externalisée à Saint-Grégoire (35760)](https://www.excellya.fr/raf-externalise-saint-gregoire) : RAF et DAF externalisée à Saint-Grégoire : trésorerie, prévisionnel, tableaux de bord, contrôle de gestion, clôtures. À temps partagé, sur site ou à distance, 4
+- [RAF et DAF externalisée à Bruz (35170)](https://www.excellya.fr/raf-externalise-bruz) : RAF et DAF externalisée à Bruz : trésorerie, prévisionnel, tableaux de bord, contrôle de gestion, clôtures. À temps partagé, sur site ou à distance, 40 € HT/h.
+- [RAF et DAF externalisée à Vitré (35500)](https://www.excellya.fr/raf-externalise-vitre) : RAF et DAF externalisée à Vitré : trésorerie, prévisionnel, tableaux de bord, contrôle de gestion, clôtures. À temps partagé, sur site ou à distance, 40 € HT/h.
+- [RAF et DAF externalisée à Chantepie (35135)](https://www.excellya.fr/raf-externalise-chantepie) : RAF et DAF externalisée à Chantepie : trésorerie, prévisionnel, tableaux de bord, contrôle de gestion, clôtures. À temps partagé, sur site ou à distance, 40 € H
+- [RAF et DAF externalisée à Laval (53000)](https://www.excellya.fr/raf-externalise-laval) : RAF et DAF externalisée à Laval : trésorerie, prévisionnel, tableaux de bord, contrôle de gestion, clôtures. À temps partagé, sur site ou à distance, 40 € HT/h.
+- [RAF et DAF externalisée à Changé (53810)](https://www.excellya.fr/raf-externalise-change) : RAF et DAF externalisée à Changé : trésorerie, prévisionnel, tableaux de bord, contrôle de gestion, clôtures. À temps partagé, sur site ou à distance, 40 € HT/h
+- [RAF et DAF externalisée à Saint-Berthevin (53940)](https://www.excellya.fr/raf-externalise-saint-berthevin) : RAF et DAF externalisée à Saint-Berthevin : trésorerie, prévisionnel, tableaux de bord, contrôle de gestion, clôtures. À temps partagé, sur site ou à distance, 
+- [RAF et DAF externalisée à La Gravelle (53410)](https://www.excellya.fr/raf-externalise-la-gravelle) : RAF et DAF externalisée à La Gravelle : trésorerie, prévisionnel, tableaux de bord, contrôle de gestion, clôtures. À temps partagé, sur site ou à distance, 40 €
 
-## Secteur rennais (Rennes, Cesson-Sévigné, Saint-Grégoire)
+## Pôles d'affaires
 
-- [Secrétaire indépendante à Rennes](https://www.excellya.fr/secretaire-independante-rennes) : Secrétaire indépendante à Rennes pour TPE, artisans et indépendants : devis, factures, relances, courriers, classement. 40 € HT/h, sans engagement.
-- [RAF externalisée à temps partagé à Rennes](https://www.excellya.fr/raf-externalise-rennes) : RAF externalisée à Rennes : trésorerie, tableaux de bord, analyse des coûts, préparation des clôtures, quelques heures par mois. DECF (Bac+4), 40 € HT/h.
+- [Pôles d'affaires de Rennes et Laval](https://www.excellya.fr/poles-affaires) : EuroRennes, La Courrouze, Atalante, Champeaux, Edonia, ViaSilva, gare de Laval : une RAF et DAF externalisée pour chaque quartier de bureaux.
+- [RAF / DAF externalisée EuroRennes, quartier gare](https://www.excellya.fr/raf-externalise-eurorennes) : RAF et DAF externalisée pour les sièges, directions régionales et cabinets d'EuroRennes : reporting groupe, clôtures, audits, rentabilité des dossiers.
+- [RAF / DAF externalisée – La Courrouze](https://www.excellya.fr/raf-externalise-la-courrouze) : RAF et DAF externalisée à La Courrouze (Saint-Jacques-de-la-Lande) : missions financières ponctuelles pour grands comptes, suivi régulier pour petites équipes.
+- [DAF à temps partagé start-up Atalante, ViaSilva](https://www.excellya.fr/raf-externalise-atalante) : DAF à temps partagé pour les start-up d'Atalante Beaulieu et ViaSilva : prévisionnel, autonomie de trésorerie, suivi des financements, reporting investisseurs.
+- [RAF / DAF externalisée – Champeaux et route de Lorient](https://www.excellya.fr/raf-externalise-champeaux-route-de-lorient) : RAF externalisée pour les PME et agences d'Atalante Champeaux et de la route de Lorient : contrôle de gestion, tableaux de bord, revue des coûts, reporting siège.
+- [RAF / DAF externalisée – Quartier de la gare de Laval](https://www.excellya.fr/raf-externalise-laval-gare) : RAF et DAF externalisée pour les sièges, agences et sociétés de services du quartier de la gare de Laval, à 20 minutes de Port-Brillet. 40 € HT/h.
+
+## Autres pages locales
+
 - [Facturation électronique à Rennes : accompagnement PME](https://www.excellya.fr/facturation-electronique-rennes) : Accompagnement des PME rennaises vers la facturation électronique : diagnostic, choix d'une plateforme agréée, mise à jour des factures et prise en main.
-- [Secrétaire indépendante à Cesson-Sévigné](https://www.excellya.fr/secretaire-independante-cesson-sevigne) : Secrétaire indépendante à Cesson-Sévigné pour start-up, consultants et TPE : factures, relances, notes de frais, courriers. 40 € HT/h, sans engagement.
 - [Facturation électronique à Cesson-Sévigné](https://www.excellya.fr/facturation-electronique-cesson-sevigne) : Facturation électronique pour les sociétés de services de Cesson-Sévigné : facturation au jalon, grands comptes, SIREN clients, choix de la plateforme.
-- [Secrétaire indépendante à Saint-Grégoire](https://www.excellya.fr/secretaire-independante-saint-gregoire) : Secrétaire indépendante à Saint-Grégoire pour commerces, artisans et TPE : factures fournisseurs, devis, relances, courriers. 40 € HT/h, sans engagement.
-- [Gestion administrative de cabinet libéral, Saint-Grégoire](https://www.excellya.fr/cabinet-liberal-saint-gregoire) : Médecins, kinés, dentistes, avocats à Saint-Grégoire : suivi des honoraires, organismes, classement et dossier AGA, en toute confidentialité. 40 € HT/h.
-
-## Pôles d'affaires (quartiers de bureaux)
-
-- [Pôles d'affaires de Rennes et Laval](https://www.excellya.fr/poles-affaires) : EuroRennes, La Courrouze, Atalante, Champeaux, Edonia, ViaSilva, gare de Laval : une assistante administrative indépendante pour chaque quartier de bureaux.
-- [Assistante administrative EuroRennes, quartier gare](https://www.excellya.fr/assistante-administrative-eurorennes) : Renfort administratif pour les sièges, cabinets de conseil et d'avocats d'EuroRennes et du quartier de la gare de Rennes : pics, absences, honoraires, reporting.
-- [Assistante administrative La Courrouze, Saint-Jacques](https://www.excellya.fr/assistante-administrative-la-courrouze) : Assistante administrative pour les entreprises de La Courrouze à Saint-Jacques-de-la-Lande : grands comptes, sièges, centres d'affaires. Missions ponctuelles ou régulières.
-- [Assistante administrative start-up Atalante, ViaSilva](https://www.excellya.fr/assistante-administrative-atalante) : Administratif des start-up et entreprises tech d'Atalante Beaulieu et ViaSilva : facturation, notes de frais, suivi des financements, tableaux de bord investisseurs.
-- [Assistante administrative Champeaux, route de Lorient](https://www.excellya.fr/assistante-administrative-champeaux-route-de-lorient) : Assistante administrative pour les PME et agences d'Atalante Champeaux, de la route de Lorient et du parc des Chevrons à Rennes : rattrapage, récurrent, reporting.
-- [Assistante administrative quartier gare de Laval](https://www.excellya.fr/assistante-administrative-laval-gare) : Assistante administrative pour les sièges, agences et sociétés de services du quartier de la gare de Laval, à 20 minutes de Port-Brillet. 40 € HT/h, sans engagement.
+- [Gestion financière de cabinet libéral, Saint-Grégoire](https://www.excellya.fr/cabinet-liberal-saint-gregoire) : Médecins, kinés, dentistes, avocats à Saint-Grégoire : rentabilité, trésorerie, honoraires et dossier AGA, suivis par une RAF externalisée, en toute confidentialité.
+- [Formation Excel à Rennes (35000)](https://www.excellya.fr/formation-excel-rennes) : Formation Excel à Rennes sur vos propres fichiers : formules de gestion, tableaux croisés dynamiques, tableaux de bord financiers. Dans vos locaux ou en visio.
+- [Formation Excel à Cesson-Sévigné (35510)](https://www.excellya.fr/formation-excel-cesson-sevigne) : Formation Excel à Cesson-Sévigné sur vos propres fichiers : formules de gestion, tableaux croisés dynamiques, tableaux de bord financiers. Dans vos locaux ou en visio.
+- [Formation Excel à Saint-Grégoire (35760)](https://www.excellya.fr/formation-excel-saint-gregoire) : Formation Excel à Saint-Grégoire sur vos propres fichiers : formules de gestion, tableaux croisés dynamiques, tableaux de bord financiers. Dans vos locaux ou en visio.
+- [Formation Excel à Bruz (35170)](https://www.excellya.fr/formation-excel-bruz) : Formation Excel à Bruz sur vos propres fichiers : formules de gestion, tableaux croisés dynamiques, tableaux de bord financiers. Dans vos locaux ou en visio.
+- [Formation Excel à Vitré (35500)](https://www.excellya.fr/formation-excel-vitre) : Formation Excel à Vitré sur vos propres fichiers : formules de gestion, tableaux croisés dynamiques, tableaux de bord financiers. Dans vos locaux ou en visio.
 
 ## Conseils
 
 - [Relancer un impayé : la méthode en 5 étapes](https://www.excellya.fr/relancer-un-impaye) : Rappel courtois, appel, relance écrite, mise en demeure, recouvrement : la méthode en 5 étapes pour se faire payer, avec les délais légaux et l'indemnité de 40 €.
 - [Préparer son dossier de bilan pour le comptable](https://www.excellya.fr/preparer-dossier-bilan) : La liste des pièces à rassembler pour votre expert-comptable (banque, ventes, achats, frais, stocks) et le bon calendrier pour une clôture au 31 décembre.
-- [Externaliser son administratif : quand est-ce rentable ?](https://www.excellya.fr/externaliser-administratif-rentable) : Cinq signaux qui montrent qu'il est temps de déléguer son administratif, le calcul à faire et par où commencer. Avec un simulateur de coût.
+- [Externaliser sa fonction financière : quand ?](https://www.excellya.fr/externaliser-administratif-rentable) : Cinq signaux qui montrent qu'il est temps d'externaliser sa fonction administrative et financière, le calcul à faire et par où commencer.

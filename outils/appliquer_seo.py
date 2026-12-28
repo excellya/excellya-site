@@ -10,29 +10,29 @@ ORG = D + "/#entreprise"; PERSON = D + "/#anne-machon"; SITE = D + "/#site"
 def esc(s): return html.escape(s, quote=True)
 def text(x): return re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', x))).strip()
 
-SERVICES = ["Facturation et relance des impayés", "Suivi de trésorerie et tableaux de bord", "Contrôle des factures fournisseurs",
-            "Préparation du dossier de bilan pour l'expert-comptable", "RAF externalisée à temps partagé",
-            "Accompagnement à la facturation électronique", "Classement et archivage numérique", "Formation Excel en entreprise"]
+SERVICES = ["RAF externalisée à temps partagé", "DAF à temps partagé", "Prévisionnel et suivi de trésorerie", "Tableaux de bord et contrôle de gestion",
+            "Gestion du poste clients et recouvrement amiable", "Préparation des clôtures avec l'expert-comptable",
+            "Accompagnement à la facturation électronique", "Formation Excel en entreprise"]
 AREAS = [{"@type": "City", "name": v, "containedInPlace": {"@type": "AdministrativeArea", "name": d}} for v, cp, d in CITIES.values()] + \
         [{"@type": "AdministrativeArea", "name": "Ille-et-Vilaine"}, {"@type": "AdministrativeArea", "name": "Mayenne"}, {"@type": "Country", "name": "France"}]
 PRICE = {"@type": "UnitPriceSpecification", "price": 40, "priceCurrency": "EUR", "unitText": "heure", "valueAddedTaxIncluded": False}
 
 org = {"@type": ["ProfessionalService", "LocalBusiness"], "@id": ORG, "name": "Excellya",
-       "alternateName": "Excellya – Anne Machon, assistante administrative indépendante",
-       "description": "Assistante administrative indépendante et RAF externalisée pour PME, grandes entreprises, indépendants et professions libérales. Interventions sur site en Ille-et-Vilaine et en Mayenne (Rennes, Laval), et à distance partout en France.",
+       "alternateName": "Excellya – Anne Machon, RAF et DAF externalisée",
+       "description": "RAF et DAF externalisée à temps partagé pour PME, ETI, TPE et cabinets libéraux : trésorerie, tableaux de bord, contrôle de gestion, clôtures. Interventions sur site en Ille-et-Vilaine et en Mayenne (Rennes, Laval), et à distance partout en France.",
        "url": D + "/", "logo": D + "/logo.png", "image": D + "/og-image.jpg",
        "telephone": "+33 6 77 16 04 58", "email": "contact.excellya@gmail.com",
        "address": {"@type": "PostalAddress", "addressLocality": "Port-Brillet", "postalCode": "53410", "addressRegion": "Pays de la Loire", "addressCountry": "FR"},
        "founder": {"@id": PERSON}, "employee": {"@id": PERSON}, "sameAs": [LINKEDIN],
        "priceRange": "40 € HT/h", "currenciesAccepted": "EUR", "areaServed": AREAS,
-       "knowsAbout": ["Gestion administrative", "Facturation", "Relance des impayés", "Trésorerie", "Tableaux de bord", "Facturation électronique", "Microsoft Excel", "Préparation des bilans"],
+       "knowsAbout": ["Direction administrative et financière", "Trésorerie", "Prévisionnel", "Contrôle de gestion", "Tableaux de bord", "Facturation électronique", "Microsoft Excel", "Clôtures comptables"],
        "identifier": {"@type": "PropertyValue", "propertyID": "SIRET", "value": "91025845800025"},
        "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Prestations Excellya", "itemListElement": [
            {"@type": "Offer", "itemOffered": {"@type": "Service", "name": s}, "priceSpecification": PRICE} for s in SERVICES]}}
-person = {"@type": "Person", "@id": PERSON, "name": "Anne Machon", "jobTitle": "Assistante administrative indépendante et RAF externalisée",
+person = {"@type": "Person", "@id": PERSON, "name": "Anne Machon", "jobTitle": "RAF et DAF externalisée à temps partagé",
           "worksFor": {"@id": ORG}, "url": D + "/qui-suis-je", "sameAs": [LINKEDIN],
           "hasCredential": {"@type": "EducationalOccupationalCredential", "name": "DECF – Diplôme d'études comptables et financières", "credentialCategory": "Diplôme de niveau Bac+4"},
-          "knowsAbout": ["Gestion administrative", "Comptabilité d'entreprise", "Contrôle de gestion", "Microsoft Excel"]}
+          "knowsAbout": ["Gestion financière", "Comptabilité d'entreprise", "Contrôle de gestion", "Trésorerie", "Microsoft Excel"]}
 website = {"@type": "WebSite", "@id": SITE, "url": D + "/", "name": "Excellya", "inLanguage": "fr-FR", "publisher": {"@id": ORG}}
 
 COORDS = {"rennes": (48.1147, -1.6794), "cesson-sevigne": (48.1211, -1.6033), "saint-gregoire": (48.1517, -1.6850)}
@@ -51,7 +51,7 @@ def bref_html(d, page):
     if page.startswith("formation-excel"):
         rows = [("Lieu", f"Dans vos locaux à {ville}, ou en visio"), ("Format", "Individuel ou petit groupe, séances de 2 à 3 h"), ("Niveau", "Du débutant à l'avancé, sur vos propres fichiers"), ("Tarif", "Sur devis"), ("Formatrice", "Anne Machon, DECF (Bac+4)")]
     else:
-        rows = [("Zone", f"{ville} et alentours, sur site ou à distance"), ("Tarif", "40 € HT de l'heure, sans engagement"), ("Missions", "Facturation, relances, trésorerie, tableaux de bord, bilans"), ("Interlocutrice", "Anne Machon, DECF (Bac+4)"), ("Contact", "06 77 16 04 58")]
+        rows = [("Zone", f"{ville} et alentours, sur site ou à distance"), ("Tarif", "40 € HT de l'heure, sans engagement"), ("Missions", "Trésorerie, tableaux de bord, contrôle de gestion, clôtures"), ("Interlocutrice", "Anne Machon, DECF (Bac+4)"), ("Contact", "06 77 16 04 58")]
     dl = "".join(f"<dt>{a}</dt><dd>{b}</dd>" for a, b in rows)
     return f'<div class="card bref"><span class="ref">En bref</span><dl>{dl}</dl></div>\n    '
 
@@ -137,7 +137,8 @@ for path in sorted(glob.glob(os.path.join(PUB, '*.html'))):
     if d.get("city") and 'class="card bref"' not in s:
         a = s.index('<div class="grid2">', s.index('<main>'))
         s = s[:a] + bref_html(d, page) + s[a:]
-    if d.get("faq") and 'class="block seo-faq"' not in s:
+    s = re.sub(r'<div class="block seo-faq">.*?\n    </div>\n    ', '', s, flags=re.S)
+    if d.get("faq"):
         s = insert_in_section(s, faq_html(d["faq"]))
     # articles : auteur et dates visibles
     if d.get("kind") == "article" and '<time' not in s:
