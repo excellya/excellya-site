@@ -142,3 +142,27 @@ for slug, (q, a) in FX.items():
       desc=f"Formation Excel à {v} sur vos propres fichiers : formules de gestion, tableaux croisés dynamiques, tableaux de bord financiers. Dans vos locaux ou en visio.",
       kind="service", city=slug, crumbs=[("Formation Excel", "/formation-excel")], service=(f"Formation Excel à {v}", "Formation bureautique"),
       faq=[(q, a), (f"Combien coûte une formation Excel à {v} ?", "Sur devis, selon votre niveau, vos objectifs et le nombre de participants.")])
+
+# --- Vocabulaire varié (RAF, DAF, gestion financière externalisée, contrôle de gestion…) ---
+from varier_termes import VILLES as _V, POLES as _PO
+_OPEN = {"A": "{t} : trésorerie, prévisionnel, tableaux de bord, contrôle de gestion et clôtures, sur site ou à distance. 40 € HT/h, sans engagement.",
+         "B": "{t} : suivi de trésorerie, poste clients, fournisseurs et préparation des clôtures avec votre expert-comptable. Sur site ou à distance, 40 € HT/h.",
+         "C": "{t} : des chiffres fiables chaque mois pour décider. Tableaux de bord, marges, prévisionnel. Une indépendante, sur site ou à distance, 40 € HT/h.",
+         "D": "{t} : pilotage financier et contrôle de gestion au volume dont vous avez besoin, en lien avec votre expert-comptable. 40 € HT/h, sans engagement."}
+for _k, (_h1, _t, _m, _r, _i) in _V.items():
+    _p = P["raf-externalise-" + _k]
+    _p["title"] = _t + " | Excellya"
+    _d = _OPEN[_i].format(t=_t)
+    _p["desc"] = _d if len(_d) <= 160 else _d[:157].rsplit(" ", 1)[0] + "…"
+    _p["service"] = (_h1, "Direction administrative et financière externalisée")
+for _k, (_h1, _t) in _PO.items():
+    P["raf-externalise-" + _k]["title"] = _t + " | Excellya"
+    P["raf-externalise-" + _k]["service"] = (_h1, "Direction administrative et financière externalisée")
+P["entreprises"]["title"] = "Direction financière externalisée pour PME et ETI | Excellya"
+P["prestations"]["title"] = "Gestion financière externalisée : missions et tarif | Excellya"
+P["faq"]["title"] = "FAQ gestion financière externalisée, RAF, DAF | Excellya"
+P["rennes-metropole"]["title"] = "RAF externalisée : Rennes, Laval et à distance | Excellya"
+P["poles-affaires"]["title"] = "Direction financière externalisée, pôles d'affaires | Excellya"
+
+P["independants"]["title"] = "Gestionnaire administrative indépendante pour TPE | Excellya"
+P["independants"]["desc"] = "Gestionnaire administrative et financière indépendante pour TPE, artisans et indépendants : trésorerie, marge, encaissements, prévisionnel et dossier bancaire."

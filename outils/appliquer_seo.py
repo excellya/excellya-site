@@ -18,7 +18,7 @@ AREAS = [{"@type": "City", "name": v, "containedInPlace": {"@type": "Administrat
 PRICE = {"@type": "UnitPriceSpecification", "price": 40, "priceCurrency": "EUR", "unitText": "heure", "valueAddedTaxIncluded": False}
 
 org = {"@type": ["ProfessionalService", "LocalBusiness"], "@id": ORG, "name": "Excellya",
-       "alternateName": "Excellya – Anne Machon, RAF et DAF externalisée",
+       "alternateName": ["Excellya – Anne Machon, RAF et DAF externalisée", "Excellya – gestionnaire administrative et financière indépendante"],
        "description": "RAF et DAF indépendante pour PME, ETI, TPE et cabinets libéraux : trésorerie, tableaux de bord, contrôle de gestion, clôtures. Interventions sur site en Ille-et-Vilaine et en Mayenne (Rennes, Laval), et à distance partout en France.",
        "url": D + "/", "logo": D + "/logo.png", "image": D + "/og-image.jpg",
        "telephone": "+33 6 77 16 04 58", "email": "contact.excellya@gmail.com",
@@ -29,7 +29,7 @@ org = {"@type": ["ProfessionalService", "LocalBusiness"], "@id": ORG, "name": "E
        "identifier": {"@type": "PropertyValue", "propertyID": "SIRET", "value": "91025845800025"},
        "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Prestations Excellya", "itemListElement": [
            {"@type": "Offer", "itemOffered": {"@type": "Service", "name": s}, "priceSpecification": PRICE} for s in SERVICES]}}
-person = {"@type": "Person", "@id": PERSON, "name": "Anne Machon", "jobTitle": "RAF et DAF indépendante",
+person = {"@type": "Person", "@id": PERSON, "name": "Anne Machon", "jobTitle": "Gestionnaire administrative et financière indépendante, RAF et DAF externalisée",
           "worksFor": {"@id": ORG}, "url": D + "/qui-suis-je", "sameAs": [LINKEDIN],
           "hasCredential": {"@type": "EducationalOccupationalCredential", "name": "DECF – Diplôme d'études comptables et financières", "credentialCategory": "Diplôme de niveau Bac+4"},
           "knowsAbout": ["Gestion financière", "Comptabilité d'entreprise", "Contrôle de gestion", "Trésorerie", "Microsoft Excel"]}
