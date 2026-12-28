@@ -80,7 +80,8 @@ def graph(page, d, s, title, desc, canon):
         if d.get("city"):
             v, cp, dep = CITIES[d["city"]]
             svc["areaServed"] = {"@type": "City", "name": v, "address": {"@type": "PostalAddress", "postalCode": cp, "addressLocality": v, "addressCountry": "FR"}, "containedInPlace": {"@type": "AdministrativeArea", "name": dep}}
-            if d["city"] in COORDS: svc["areaServed"]["geo"] = {"@type": "GeoCoordinates", "latitude": COORDS[d["city"]][0], "longitude": COORDS[d["city"]][1]}
+            if d.get("place"): svc["areaServed"] = {"@type": "Place", "name": d["place"], "containedInPlace": svc["areaServed"]}
+            elif d["city"] in COORDS: svc["areaServed"]["geo"] = {"@type": "GeoCoordinates", "latitude": COORDS[d["city"]][0], "longitude": COORDS[d["city"]][1]}
         else:
             svc["areaServed"] = AREAS
         nodes.append(svc)

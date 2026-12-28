@@ -213,3 +213,41 @@ for _slug, _q in [("rennes", ("Quels services proposez-vous aux entreprises renn
 P["assistante-administrative-rennes"]["desc"] = "Assistante administrative indépendante à Rennes : facturation, relances, trésorerie, RAF externalisée, facturation électronique. Sur site ou à distance, 40 € HT/h."
 P["assistante-administrative-cesson-sevigne"]["desc"] = "Assistante administrative indépendante à Cesson-Sévigné (ViaSilva, Champs Blancs, Rigourdière) : facturation, relances, notes de frais, tableaux de bord. 40 € HT/h."
 P["assistante-administrative-saint-gregoire"]["desc"] = "Assistante administrative indépendante à Saint-Grégoire (Edonia, Champ Daguet, Pontay) : factures, relances, cabinets libéraux, bilans. 40 € HT/h, sans engagement."
+
+# --- Pôles d'affaires ---
+def _pole(key, title, desc, city, place, faq):
+    P[key] = dict(title=title, desc=desc, kind="service", city=city, place=place, crumbs=[("Villes", "/rennes-metropole"), ("Pôles d'affaires", "/poles-affaires")],
+                  service=(f"Assistante administrative indépendante – {place}", "Assistance administrative"), faq=faq)
+_pole("assistante-administrative-eurorennes", "Assistante administrative EuroRennes, quartier gare | Excellya",
+ "Renfort administratif pour les sièges, cabinets de conseil et d'avocats d'EuroRennes et du quartier de la gare de Rennes : pics, absences, honoraires, reporting.",
+ "rennes", "EuroRennes – quartier de la gare de Rennes",
+ [("Pouvez-vous renforcer une assistante déjà en poste ?", "Oui. C'est même le cas le plus fréquent dans les sièges et cabinets du quartier de la gare : absorber un pic de facturation, une clôture ou couvrir une absence, sans recruter."),
+  ("Gérez-vous les notes d'honoraires d'un cabinet d'avocats ?", "Oui : émission des notes d'honoraires, suivi des provisions et des règlements, relances et classement, avec des modalités de confidentialité précisées au devis."),
+  ("Combien coûte une assistante externalisée à EuroRennes ?", "40 € HT de l'heure (48 € TTC), facturés au temps réel et ajustés au quart d'heure, sans engagement.")])
+_pole("assistante-administrative-la-courrouze", "Assistante administrative La Courrouze, Saint-Jacques | Excellya",
+ "Assistante administrative pour les entreprises de La Courrouze à Saint-Jacques-de-la-Lande : grands comptes, sièges, centres d'affaires. Missions ponctuelles ou régulières.",
+ "rennes", "La Courrouze – Saint-Jacques-de-la-Lande",
+ [("Intervenez-vous pour une mission ponctuelle dans une grande entreprise ?", "Oui : rattrapage de factures fournisseurs, rapprochement de commandes, archivage avant un déménagement ou préparation d'un audit, sur une mission définie avec un début et une fin."),
+  ("Travaillez-vous avec les petites équipes installées en centre d'affaires ?", "Oui. Facturation, relances, notes de frais et pièces pour le comptable, quelques heures par mois, sans engagement."),
+  ("Intervenez-vous aussi près de l'aéroport ?", "Oui, dans la zone Airlande et dans tout le sud-ouest de la métropole rennaise, sur site ou à distance.")])
+_pole("assistante-administrative-atalante", "Assistante administrative start-up Atalante, ViaSilva | Excellya",
+ "Administratif des start-up et entreprises tech d'Atalante Beaulieu et ViaSilva : facturation, notes de frais, suivi des financements, tableaux de bord investisseurs.",
+ "cesson-sevigne", "Technopole Atalante Beaulieu et ViaSilva",
+ [("Une start-up a-t-elle vraiment besoin d'une assistante externalisée ?", "Quand l'administratif retombe sur un fondateur, oui. Quelques heures par mois suffisent souvent pour la facturation, les notes de frais et le suivi des échéances, ce qui libère du temps pour le produit et les clients."),
+  ("Pouvez-vous suivre nos aides et subventions ?", "Oui : calendrier des échéances, pièces justificatives à rassembler, suivi des versements. Le montage des dossiers de financement reste de votre ressort ou de celui de vos conseils."),
+  ("Pouvez-vous préparer un tableau de bord pour nos investisseurs ?", "Oui : chiffre d'affaires, trésorerie et dépenses dans un tableau Excel clair, mis à jour chaque mois, que l'équipe peut ensuite faire vivre seule.")])
+_pole("assistante-administrative-champeaux-route-de-lorient", "Assistante administrative Champeaux, route de Lorient | Excellya",
+ "Assistante administrative pour les PME et agences d'Atalante Champeaux, de la route de Lorient et du parc des Chevrons à Rennes : rattrapage, récurrent, reporting.",
+ "rennes", "Atalante Champeaux et route de Lorient, Rennes",
+ [("Pouvez-vous rattraper un retard administratif important ?", "Oui. Factures fournisseurs en attente, classement accumulé ou relances jamais faites : je reprends le stock sur une mission courte, puis on décide ensemble s'il faut un suivi régulier."),
+  ("Travaillez-vous pour des agences de groupes nationaux ?", "Oui : remontée des chiffres et des pièces au siège dans les formats demandés, suivi des factures locales et interface avec les services centraux."),
+  ("Quel est votre tarif ?", "40 € HT de l'heure (48 € TTC), au temps réel, sans engagement ni minimum.")])
+_pole("assistante-administrative-laval-gare", "Assistante administrative quartier gare de Laval | Excellya",
+ "Assistante administrative pour les sièges, agences et sociétés de services du quartier de la gare de Laval, à 20 minutes de Port-Brillet. 40 € HT/h, sans engagement.",
+ "laval", "Quartier de la gare de Laval",
+ [("Êtes-vous loin du quartier de la gare de Laval ?", "Non. Le bureau d'Excellya est à Port-Brillet, à une vingtaine de minutes : les passages sur site sont faciles et les frais de déplacement limités."),
+  ("Accompagnez-vous les PME lavalloises vers la facturation électronique ?", "Oui : diagnostic, comparatif des plateformes agréées, mise à jour des données clients et prise en main. L'émission devient obligatoire pour les PME au 1er septembre 2027."),
+  ("Proposez-vous la formation Excel à Laval ?", "Oui, dans vos locaux ou en visio, sur vos propres fichiers, sur devis.")])
+P["poles-affaires"] = dict(title="Pôles d'affaires de Rennes et Laval | Excellya",
+ desc="EuroRennes, La Courrouze, Atalante, Champeaux, Edonia, ViaSilva, gare de Laval : une assistante administrative indépendante pour chaque quartier de bureaux.",
+ kind="collection", crumbs=[("Villes", "/rennes-metropole")])
